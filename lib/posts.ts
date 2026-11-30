@@ -115,7 +115,7 @@ export const POSTS: PostMeta[] = [
   {
   slug: "what-color-shirt-goes-with-brown-pants",
   title: "What Color Shirt Goes with Brown Pants? 8 Best Matches",
-  metaTitle: "Shirts to Wear with Brown Pants",
+  metaTitle: "What Color Shirt Goes with Brown Pants? 8 Matches",
   metaDescription: "What color shirt goes with brown pants? Compare 8 shirt colors for tan, medium and dark brown trousers, with outfit ideas for work and weekends.",
   description: "What color shirt goes with brown pants? Compare white, cream, light blue, pink, sage, navy, burgundy and black for different brown shades.",
   excerpt: "Compare eight shirt colors for light, medium and dark brown pants, with practical outfit combinations for work, weekends and evenings.",
@@ -506,7 +506,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "button-up-vs-button-down-shirt",
     title: "Button-Up vs Button-Down Shirts: What's the Difference?",
-    metaTitle: "Button-Up vs Button-Down Shirts: Key Differences",
+    metaTitle: "Button-Up vs Button-Down: Key Differences",
     metaDescription: "Button-up vs button-down shirts explained. Learn the collar difference, which style is more formal and how to wear each.",
     description: "Understand the difference between button-up and button-down shirts, including collar construction, formality, fabrics and outfit choices.",
     excerpt: "The difference is at the collar: every button-down is a button-up, but not every button-up has collar buttons.",
