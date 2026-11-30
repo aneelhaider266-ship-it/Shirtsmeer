@@ -93,7 +93,7 @@ export const POSTS: PostMeta[] = [
 {
   slug: "what-color-shirt-goes-with-grey-pants",
   title: "What Color Shirt Goes with Grey Pants? Best Colors & Outfits",
-  metaTitle: "What Color Shirt Goes with Grey Pants? 8 Matches",
+  metaTitle: "What Color Shirt Goes with Grey Pants?",
   metaDescription: "What color shirt goes with grey pants? Compare white, blue, navy, black and pink shirts for light grey, medium grey and charcoal trousers.",
   description: "Compare the best shirt colors for grey pants, including white, light blue, navy, black, pink and lavender, with outfit ideas for work and weekends.",
   excerpt: "Find shirt colors that work with light grey, medium grey and charcoal pants, with practical outfit ideas for work, evenings and weekends.",
@@ -115,7 +115,7 @@ export const POSTS: PostMeta[] = [
   {
   slug: "what-color-shirt-goes-with-brown-pants",
   title: "What Color Shirt Goes with Brown Pants? 8 Best Matches",
-  metaTitle: "What Color Shirt Goes with Brown Pants? 8 Matches",
+  metaTitle: "What Color Shirt Goes with Brown Pants?",
   metaDescription: "What color shirt goes with brown pants? Compare 8 shirt colors for tan, medium and dark brown trousers, with outfit ideas for work and weekends.",
   description: "What color shirt goes with brown pants? Compare white, cream, light blue, pink, sage, navy, burgundy and black for different brown shades.",
   excerpt: "Compare eight shirt colors for light, medium and dark brown pants, with practical outfit combinations for work, weekends and evenings.",
