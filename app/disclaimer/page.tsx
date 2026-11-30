@@ -17,7 +17,7 @@ export default function DisclaimerPage() {
       <div className="p-4 bg-amber-50 border-l-4 border-amber-500 rounded-r-lg mb-8 flex items-start gap-3">
         <AlertCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
         <p className="text-sm text-amber-900 leading-relaxed font-medium">
-          Radical Transparency: ShirtsMeer maintains total editorial independence. When you purchase clothing, footwear, or accessories through links published on our website, we may earn an affiliate commission at zero additional cost to you.
+          Editorial Independence: Affiliate relationships help support ShirtsMeer, but they do not determine our editorial conclusions. When you purchase clothing, footwear, or accessories through qualifying links on our website, we may earn a commission at no additional cost to you.
         </p>
       </div>
 
@@ -29,10 +29,10 @@ export default function DisclaimerPage() {
         <p>ShirtsMeer is an approved participant in the Amazon Services LLC Associates Program, an international affiliate advertising network engineered to enable digital content creators and niche publications to earn referral advertising fees by promoting and hyperlinking to Amazon.com and affiliated global properties. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
 
         <h2 className="text-xl font-bold text-slate-900">3. Independent Editorial Integrity</h2>
-        <p>Our comprehensive styling guides—including our foundational <Link href="/blog/what-color-shirt-goes-with-grey-pants" className="text-blue-600 font-medium hover:underline">Grey Pants Color Matrix</Link> and detailed <Link href="/blog/what-color-shirt-goes-with-navy-pants" className="text-blue-600 font-medium hover:underline">Navy Trousers Guide</Link>—are conceived and written entirely by our editorial desk based on objective color theory and textile quality. Retailers cannot purchase favorable review scores or alter our factual assessments.</p>
+        <p>Our styling guides—including our <Link href="/blog/what-color-shirt-goes-with-grey-pants" className="text-blue-600 font-medium hover:underline">Grey Pants Guide</Link> and <Link href="/blog/what-color-shirt-goes-with-navy-pants" className="text-blue-600 font-medium hover:underline">Navy Pants Guide</Link>—are developed by our editorial team using practical color-coordination principles, garment details and research. Affiliate relationships do not buy favorable coverage. Reviews identify when they are research-based rather than based on first-hand product testing.</p>
 
         <h2 className="text-xl font-bold text-slate-900">4. Pricing and Stock Availability Notice</h2>
-        <p>Apparel pricing, promotional bundle discounts (such as multi-buy shirt promotions), and garment stock levels change dynamically on merchant platforms. While we routinely audit our external references, ShirtsMeer cannot guarantee that listed prices or sizes remain available at the exact moment of reading.</p>
+        <p>Apparel pricing, promotional bundle discounts (such as multi-buy shirt promotions), and garment stock levels change dynamically on merchant platforms. Prices, promotions and stock are controlled by retailers and can change without notice. Check the retailer's product page for current pricing, sizing and availability.</p>
 
         <p>Have questions regarding commercial partnerships? Submit your inquiry through our <Link href="/contact" className="text-blue-600 font-medium hover:underline">Contact Page</Link>.</p>
       </div>
