@@ -166,7 +166,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const frontmatter = post.frontmatter || {};
   const metaTitle = frontmatter.metaTitle || frontmatter.title || "Men's Styling Guide";
-  const metaDesc = frontmatter.description || "Expert styling guide for men.";
+  const metaDesc = frontmatter.metaDescription || frontmatter.description || "Expert styling guide for men.";
   const fullTitle = `${metaTitle} | ShirtsMeer`;
   
   const featuredImageUrl: string = 
