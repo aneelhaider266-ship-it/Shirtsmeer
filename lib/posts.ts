@@ -192,8 +192,8 @@ export const POSTS: PostMeta[] = [
   {
     slug: "collars-and-co-dress-collar-polo-review",
     title: "Collars & Co Dress Collar Polo Review: Fit & Value",
-    metaTitle: "Collars & Co Polo Review: Fit and Value",
-    metaDescription: "Is the Collars & Co Dress Collar Polo worth it? Check official fit, fabric and care guidance, buyer-review considerations and who it suits.",
+    metaTitle: "Collars & Co Review: Fit, Fabric & Quality",
+    metaDescription: "Read our research-based Collars & Co review covering Dress Collar Polo fit, fabric, quality considerations, care guidance and what to check in buyer reviews.",
     description: "A research-based Collars & Co Dress Collar Polo review covering official fit guidance, fabric, care instructions, buyer-review checks and value.",
     excerpt: "Considering a Collars & Co Dress Collar Polo? Review its fit options, performance fabric, care instructions and whether the structured collar suits your wardrobe.",
     leadExcerpt: "Considering a Collars & Co Dress Collar Polo? Review its fit options, performance fabric, care instructions and whether the structured collar suits your wardrobe.",
