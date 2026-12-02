@@ -511,7 +511,7 @@ export default function HomePage() {
         >
           <div className="mb-8">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#59664D]">
-              04 / Explore by Category
+              05 / Explore by Category
             </span>
 
             <h2
@@ -585,7 +585,7 @@ export default function HomePage() {
         >
           <div className="mx-auto max-w-3xl text-center">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C5CEB9]">
-              05 / The ShirtsMeer Way
+              06 / The ShirtsMeer Way
             </span>
 
             <h2
@@ -636,7 +636,7 @@ export default function HomePage() {
           aria-labelledby="final-cta-heading"
         >
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#59664D]">
-            06 / Start Somewhere Good
+            07 / Start Somewhere Good
           </span>
 
           <h2
