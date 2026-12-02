@@ -54,7 +54,24 @@ const editorialPosts = allPosts
   .filter((post) => post.slug && !featuredSlugs.has(post.slug))
   .slice(0, 6);
 
-const homepageArticles = [...colorGuides, ...editorialPosts];
+const focusedGuideSlugs = [
+  "dress-pants-with-boots",
+  "linen-pants-men-outfit",
+  "best-white-dress-shirts-for-men",
+  "white-button-down-shirts-for-men",
+  "button-up-vs-button-down-shirt",
+  "best-chinos-and-shirt-combinations-for-men",
+];
+
+const focusedGuides = focusedGuideSlugs
+  .map((slug) => allPosts.find((post) => post.slug === slug))
+  .filter(Boolean);
+
+const homepageArticles = [
+  ...colorGuides,
+  ...editorialPosts,
+  ...focusedGuides,
+];
 
 const homepageStructuredData = {
   "@context": "https://schema.org",
@@ -369,6 +386,123 @@ export default function HomePage() {
             </div>
           </section>
         )}
+
+        {/* 05. Focused style guides */}
+        <section
+          className="mb-20"
+          aria-labelledby="focused-guides-heading"
+        >
+          <div className="mb-8 max-w-3xl">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#59664D]">
+              04 / Practical Style Answers
+            </span>
+
+            <h2
+              id="focused-guides-heading"
+              className="mt-2 font-serif text-3xl font-bold sm:text-4xl"
+            >
+              Find the right guide for your outfit.
+            </h2>
+
+            <p className="mt-3 text-sm leading-7 text-[#686B64]">
+              From choosing a shirt collar and comparing fabrics to pairing
+              trousers with the right shoes, explore focused advice on fit,
+              fabric, color and everyday styling.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <Link
+              href="/blog/dress-pants-with-boots"
+              className="group rounded-2xl border border-[#E8E3D9] bg-white p-5 transition hover:-translate-y-1 hover:border-[#59664D] hover:shadow-lg"
+            >
+              <h3 className="font-bold text-[#252923] group-hover:text-[#59664D]">
+                Dress Pants with Boots
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-[#686B64]">
+                Compare Chelsea, lace-up and chukka boots with tailored trousers.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold">
+                Read the guide <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </span>
+            </Link>
+
+            <Link
+              href="/blog/linen-pants-men-outfit"
+              className="group rounded-2xl border border-[#E8E3D9] bg-white p-5 transition hover:-translate-y-1 hover:border-[#59664D] hover:shadow-lg"
+            >
+              <h3 className="font-bold text-[#252923] group-hover:text-[#59664D]">
+                Linen Pants Outfits for Men
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-[#686B64]">
+                Choose shirts, shoes and proportions for relaxed linen trousers.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold">
+                Read the guide <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </span>
+            </Link>
+
+            <Link
+              href="/blog/best-white-dress-shirts-for-men"
+              className="group rounded-2xl border border-[#E8E3D9] bg-white p-5 transition hover:-translate-y-1 hover:border-[#59664D] hover:shadow-lg"
+            >
+              <h3 className="font-bold text-[#252923] group-hover:text-[#59664D]">
+                Best White Dress Shirts for Men
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-[#686B64]">
+                Assess opacity, fabric, collar shape and fit before choosing.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold">
+                Read the guide <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </span>
+            </Link>
+
+            <Link
+              href="/blog/white-button-down-shirts-for-men"
+              className="group rounded-2xl border border-[#E8E3D9] bg-white p-5 transition hover:-translate-y-1 hover:border-[#59664D] hover:shadow-lg"
+            >
+              <h3 className="font-bold text-[#252923] group-hover:text-[#59664D]">
+                White Button-Down Shirts for Men
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-[#686B64]">
+                Compare Oxford cloth, collar details, fabric and everyday fit.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold">
+                Read the guide <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </span>
+            </Link>
+
+            <Link
+              href="/blog/button-up-vs-button-down-shirt"
+              className="group rounded-2xl border border-[#E8E3D9] bg-white p-5 transition hover:-translate-y-1 hover:border-[#59664D] hover:shadow-lg"
+            >
+              <h3 className="font-bold text-[#252923] group-hover:text-[#59664D]">
+                Button-Up vs Button-Down Shirts
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-[#686B64]">
+                Understand the collar-button difference and when each style works.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold">
+                Read the guide <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </span>
+            </Link>
+
+            <Link
+              href="/blog/best-chinos-and-shirt-combinations-for-men"
+              className="group rounded-2xl border border-[#E8E3D9] bg-white p-5 transition hover:-translate-y-1 hover:border-[#59664D] hover:shadow-lg"
+            >
+              <h3 className="font-bold text-[#252923] group-hover:text-[#59664D]">
+                Chinos and Shirt Combinations
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-[#686B64]">
+                Match shirt colors, fabrics and shoes with different chino shades.
+              </p>
+              <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold">
+                Read the guide <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </span>
+            </Link>
+          </div>
+        </section>
 
         {/* 05. Categories */}
         <section
