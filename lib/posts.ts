@@ -32,6 +32,9 @@ const SLUG_TO_JSON: Record<string, string> = {
   "button-up-vs-button-down-shirt": "button-up-vs-button-down.json",
   "best-white-dress-shirts-for-men": "best-white-dress-shirts-for-men.json",
   "white-button-down-shirts-for-men": "white-button-down-shirts-for-men.json",
+  "christmas-casual-outfits-for-men": "christmas-casual-outfits-for-men.json",
+  "christmas-dinner-outfits-for-men": "christmas-dinner-outfits-for-men.json",
+  "christmas-outfits-for-men": "christmas-outfits-for-men.json",
 };
 
 
@@ -556,6 +559,61 @@ export const POSTS: PostMeta[] = [
     image: "/smart-casual-shirt-trouser-look.webp",
     imageAlt: "White casual shirt styled with tailored trousers",
     related: ["button-up-vs-button-down-shirt", "best-white-dress-shirts-for-men", "poplin-vs-twill-vs-oxford-shirt-fabrics"]
+  },
+
+  {
+    slug: "christmas-casual-outfits-for-men",
+    title: "Christmas Casual Outfits for Men: 7 Easy Winter Looks",
+    metaTitle: "Christmas Casual Outfits for Men: 7 Easy Looks",
+    metaDescription: "Build a relaxed Christmas outfit with Oxford shirts, flannel, sweaters, chinos and dark jeans. Seven practical men's looks for casual holiday gatherings.",
+    description: "A practical guide to casual Christmas outfits for men, with shirt-led combinations, winter layers, trousers, footwear and restrained festive colors.",
+    excerpt: "Find seven easy casual Christmas outfits for men, from Oxford shirts and chinos to flannel, knitwear and dark denim.",
+    leadExcerpt: "Find seven easy casual Christmas outfits for men, from Oxford shirts and chinos to flannel, knitwear and dark denim.",
+    shortLabel: "Casual Christmas Outfits",
+    primaryKeyword: "christmas casual outfits men",
+    publishedDate: "2026-12-05",
+    updatedDate: "2026-12-05",
+    date: "2026-12-05",
+    readTime: "8 min read",
+    image: "/forest-green-shirt-chinos-editorial.webp",
+    imageAlt: "Forest-green shirt styled with chinos for a relaxed winter outfit",
+    related: ["christmas-outfits-for-men", "christmas-dinner-outfits-for-men", "best-chinos-and-shirt-combinations-for-men", "poplin-vs-twill-vs-oxford-shirt-fabrics", "dress-pants-with-boots"]
+  },
+  {
+    slug: "christmas-dinner-outfits-for-men",
+    title: "Christmas Dinner Outfits for Men: What to Wear for Every Setting",
+    metaTitle: "Christmas Dinner Outfits for Men: What to Wear",
+    metaDescription: "Choose the right men's Christmas dinner outfit for family meals, in-laws and restaurants. Compare shirts, knitwear, chinos, tailored trousers and shoes.",
+    description: "A setting-by-setting guide to men's Christmas dinner outfits, including family meals, dinners with in-laws, upscale restaurants and date nights.",
+    excerpt: "Choose a Christmas dinner outfit that fits the venue, from an Oxford shirt and chinos to tailored trousers and a blazer.",
+    leadExcerpt: "Choose a Christmas dinner outfit that fits the venue, from an Oxford shirt and chinos to tailored trousers and a blazer.",
+    shortLabel: "Christmas Dinner Outfits",
+    primaryKeyword: "christmas dinner outfit mens",
+    publishedDate: "2026-12-05",
+    updatedDate: "2026-12-05",
+    date: "2026-12-05",
+    readTime: "8 min read",
+    image: "/white-shirt-navy-pants-style.webp",
+    imageAlt: "White shirt and navy trousers for a smart dinner outfit",
+    related: ["christmas-outfits-for-men", "christmas-casual-outfits-for-men", "mens-shirt-collar-types-guide", "best-chinos-and-shirt-combinations-for-men", "dress-pants-with-boots"]
+  },
+  {
+    slug: "christmas-outfits-for-men",
+    title: "Men's Christmas Outfits: What to Wear for Every Occasion",
+    metaTitle: "Men's Christmas Outfits: Complete Style Guide",
+    metaDescription: "Explore men's Christmas outfits for casual gatherings, office parties, smart-casual events and formal dinners, with outfit formulas and color combinations.",
+    description: "A complete men's Christmas outfit guide covering casual, smart-casual, office-party and formal dress codes, plus shirts, trousers, shoes and seasonal colors.",
+    excerpt: "Find the right men's Christmas outfit for family gatherings, parties, office events and formal dinners with practical outfit formulas.",
+    leadExcerpt: "Find the right men's Christmas outfit for family gatherings, parties, office events and formal dinners with practical outfit formulas.",
+    shortLabel: "Men's Christmas Outfits",
+    primaryKeyword: "christmas outfits for men",
+    publishedDate: "2026-12-05",
+    updatedDate: "2026-12-05",
+    date: "2026-12-05",
+    readTime: "10 min read",
+    image: "/smart-casual-shirt-trouser-look.webp",
+    imageAlt: "Smart-casual men's shirt and trouser combination suitable for a holiday gathering",
+    related: ["christmas-casual-outfits-for-men", "christmas-dinner-outfits-for-men", "interview-outfit-guide", "best-chinos-and-shirt-combinations-for-men", "dress-pants-with-boots", "color-matcher"]
   },
 ];
 

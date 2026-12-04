@@ -152,6 +152,18 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     url: "/file_00000000f28c82119d815539753ea9e8.png",
     alt: "Editorial menswear image for the white button-down shirt guide",
   },
+  "christmas-casual-outfits-for-men": {
+    url: "/forest-green-shirt-chinos-editorial.webp",
+    alt: "Forest-green shirt styled with chinos for a relaxed winter outfit",
+  },
+  "christmas-dinner-outfits-for-men": {
+    url: "/white-shirt-navy-pants-style.webp",
+    alt: "White shirt and navy trousers for a smart dinner outfit",
+  },
+  "christmas-outfits-for-men": {
+    url: "/smart-casual-shirt-trouser-look.webp",
+    alt: "Smart-casual men's shirt and trouser combination for a holiday gathering",
+  },
 };
 
 export async function generateStaticParams() {
