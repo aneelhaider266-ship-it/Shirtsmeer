@@ -6,6 +6,13 @@ export const FOUNDER_SOCIAL_PROFILES = [
   "https://www.tiktok.com/@aneelhaider014",
 ];
 
+export const BRAND_SOCIAL_PROFILES = [
+  "https://www.instagram.com/shirtsmeer/",
+  "https://www.facebook.com/profile.php?id=1401878839686540",
+  "https://www.youtube.com/channel/UCY8q2hJRgH1TwGvf5dLxF1A",
+  "https://pin.it/4FsmKPEyn",
+];
+
 export function PersonJsonLd() {
   const schema = {
     "@context": "https://schema.org",
@@ -47,7 +54,7 @@ export function OrganizationJsonLd({
     url,
     logo,
     description,
-    sameAs: ["https://pin.it/4FsmKPEyn"],
+    sameAs: BRAND_SOCIAL_PROFILES,
   };
 
   return (
