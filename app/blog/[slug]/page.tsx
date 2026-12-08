@@ -128,8 +128,8 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     alt: "Relaxed warm-weather shirt and trouser combination",
   },
   "dress-pants-with-boots": {
-    url: "/white-shirt-navy-pants-style.webp",
-    alt: "Smart men's outfit with a crisp shirt and tailored trousers",
+    url: "/dress-pants-with-boots-men-guide.webp",
+    alt: "Man wearing charcoal dress pants with dark brown leather boots",
   },
   "best-chinos-and-shirt-combinations-for-men": {
     url: "/navy-shirt-beige-chinos-outfit.webp",
