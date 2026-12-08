@@ -423,8 +423,8 @@ export const POSTS: PostMeta[] = [
     updatedDate: "2026-11-21",
     date: "2026-11-21",
     readTime: "8 min read",
-    image: "/white-shirt-navy-pants-style.webp",
-    imageAlt: "Smart men's outfit with a crisp shirt and tailored trousers",
+    image: "/dress-pants-with-boots-men-guide.webp",
+    imageAlt: "Man wearing charcoal dress pants with dark brown leather boots",
     related: [
       "what-color-shirt-goes-with-grey-pants",
       "what-color-shirt-goes-with-khaki-pants",
