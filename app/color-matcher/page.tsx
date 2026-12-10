@@ -213,13 +213,45 @@ export default function ColorMatcherPage() {
                   Cognac or walnut loafers, or clean white sneakers
                 </td>
               </tr>
-              <tr className="align-top">
+              <tr className="border-b border-slate-100 align-top">
                 <td className="py-3 pr-4 font-medium text-slate-900">
                   Light khaki pants
                 </td>
                 <td className="py-3 pr-4">Matte black shirt</td>
                 <td className="py-3">
                   Clean black leather Chelsea boots
+                </td>
+              </tr>
+              <tr className="border-b border-slate-100 align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  <Link
+                    href="/blog/what-color-shirt-goes-with-olive-green-pants"
+                    className="text-blue-600 font-medium hover:underline"
+                  >
+                    Olive green pants
+                  </Link>
+                </td>
+                <td className="py-3 pr-4">
+                  Crisp white or cream shirt
+                </td>
+                <td className="py-3">
+                  Clean, fresh contrast; navy or black for a darker look
+                </td>
+              </tr>
+              <tr className="align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  <Link
+                    href="/blog/what-color-shirt-goes-with-black-pants"
+                    className="text-blue-600 font-medium hover:underline"
+                  >
+                    Black pants
+                  </Link>
+                </td>
+                <td className="py-3 pr-4">
+                  White or light blue shirt
+                </td>
+                <td className="py-3">
+                  Reliable for the office; black leather shoes
                 </td>
               </tr>
             </tbody>
