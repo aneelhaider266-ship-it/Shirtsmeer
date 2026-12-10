@@ -81,6 +81,10 @@ export interface PostMeta {
   imageAlt?: string;
   related?: string[];
   faqs?: FAQItem[];
+  // Optional absolute href for related entries that are tools/pages, not
+  // blog posts (e.g. /shirt-size-calculator). When set, related links use
+  // this instead of `/blog/${slug}`.
+  href?: string;
   [key: string]: any;
 }
 
@@ -97,7 +101,7 @@ export const POSTS: PostMeta[] = [
   slug: "what-color-shirt-goes-with-grey-pants",
   title: "What Color Shirt Goes with Grey Pants? Best Colors & Outfits",
   metaTitle: "What Color Shirt Goes with Grey Pants?",
-  metaDescription: "What color shirt goes with grey pants? Compare white, blue, navy, black and pink shirts for light grey, medium grey and charcoal trousers.",
+  metaDescription: "White, light blue, navy and black work best - but the right pick depends on light grey vs charcoal. See 7 colours, shoes and 3 ready outfits. Read the guide.",
   description: "Compare the best shirt colors for grey pants, including white, light blue, navy, black, pink and lavender, with outfit ideas for work and weekends.",
   excerpt: "Find shirt colors that work with light grey, medium grey and charcoal pants, with practical outfit ideas for work, evenings and weekends.",
   leadExcerpt: "Find shirt colors that work with light grey, medium grey and charcoal pants, with practical outfit ideas for work, evenings and weekends.",
@@ -119,7 +123,7 @@ export const POSTS: PostMeta[] = [
   slug: "what-color-shirt-goes-with-brown-pants",
   title: "What Color Shirt Goes with Brown Pants? 8 Best Matches",
   metaTitle: "What Color Shirt Goes with Brown Pants? 8 Colors",
-  metaDescription: "Find the best shirt colors for brown pants, including tan, medium and dark chocolate shades. Compare casual and dress-shirt combinations for men.",
+  metaDescription: "Compare 8 shirt colours for light, medium and dark brown pants, with work, weekend and evening outfits plus shoe pairings. Find your best match here.",
   description: "Find the best shirt colors for brown pants, including tan, medium and dark chocolate shades. Compare casual and dress-shirt combinations for men.",
   excerpt: "Compare eight shirt colors for light, medium and dark brown pants, with practical outfit combinations for work, weekends and evenings.",
   leadExcerpt: "Compare eight shirt colors for light, medium and dark brown pants, with practical outfit combinations for work, weekends and evenings.",
@@ -142,7 +146,7 @@ export const POSTS: PostMeta[] = [
     slug: "what-color-shirt-goes-with-navy-pants",
     title: "What Color Shirt Goes with Navy Pants? 7 Best Combinations",
     metaTitle: "What Color Shirt Goes with Navy Pants? 7 Colors",
-    metaDescription: "What color shirt goes with navy blue pants? Compare white, pale blue, pink, light grey and sage, with outfit ideas for work and smart-casual occasions.",
+    metaDescription: "White, light blue, pink, grey and sage compared for navy pants, with office and weekend outfit formulas and shoe advice. See all 7 combinations now.",
     description: "What color shirt goes with navy blue pants? Compare white, pale blue, pink, light grey and sage, with outfit ideas for work and smart-casual occasions.",
     excerpt: "Find the best shirt colors for navy pants, including white, light blue, pink, grey and sage, with outfit ideas for work and weekends.",
     leadExcerpt: "Find the best shirt colors for navy pants, including white, light blue, pink, grey and sage, with outfit ideas for work and weekends.",
@@ -244,13 +248,13 @@ export const POSTS: PostMeta[] = [
     readTime: "7 min read",
     image: "/smart-casual-shirt-trouser-look.webp",
     imageAlt: "Casual shirt styled with tailored trousers",
-    related: ["how-a-dress-shirt-should-fit-guide", "what-color-shirt-goes-with-khaki-pants", "criquet-shirts-retro-polo-review"],
+    related: ["shirt-size-calculator", "how-a-dress-shirt-should-fit-guide", "what-color-shirt-goes-with-khaki-pants", "criquet-shirts-retro-polo-review"],
   },
   {
     slug: "criquet-shirts-retro-polo-review",
     title: "Criquet Shirts Review: Is the Players Polo Worth It?",
     metaTitle: "Criquet Shirts Review: The Players Polo Guide",
-    metaDescription: "Research-based Criquet Players shirt guide covering removable collar stays, fabric options, fit checks, care and styling.",
+    metaDescription: "Research-based Criquet Players shirt guide covering removable collar stays, cotton, Pima and performance fabrics, fit checks, care and styling.",
     description: "A research-based guide to Criquet Players shirts, including the brand’s fabric ranges, removable collar stays, fit and styling.",
     excerpt: "Learn how Criquet Players shirts differ across cotton, Pima and performance ranges, and what to check before ordering.",
     leadExcerpt: "Learn how Criquet Players shirts differ across cotton, Pima and performance ranges, and what to check before ordering.",
@@ -268,7 +272,7 @@ export const POSTS: PostMeta[] = [
     slug: "comfort-colors-1717-vs-gildan-5000-review",
     title: "Comfort Colors 1717 vs Gildan 5000: Which Is Better?",
     metaTitle: "Comfort Colors 1717 vs Gildan 5000 Review",
-    metaDescription: "Compare Comfort Colors 1717 and Gildan 5000 by fabric weight, fibre content, garment dye, fit, care and printing suitability.",
+    metaDescription: "Compare Comfort Colors 1717 and Gildan 5000 by fabric weight, fibre content, garment dye, fit, care and printing suitability for everyday wear or printing.",
     description: "A specification-based comparison of Comfort Colors 1717 and Gildan 5000, including fabric weight, fit, colour and care.",
     excerpt: "Compare two popular blank tees by weight, cotton composition, fit and intended use before buying for everyday wear or custom printing.",
     leadExcerpt: "Compare two popular blank tees by weight, cotton composition, fit and intended use before buying for everyday wear or custom printing.",
@@ -305,7 +309,7 @@ export const POSTS: PostMeta[] = [
   title: "Broadcloth vs Oxford: Poplin, Twill & Shirt Fabric Guide",
   metaTitle: "Broadcloth vs Oxford: Shirt Fabric Guide",
   metaDescription:
-    "Broadcloth vs Oxford explained, plus how poplin and twill differ in weave, texture, formality and everyday shirt use.",
+    "Broadcloth vs Oxford explained, plus how poplin and twill differ in weave, texture, formality, creasing and everyday shirt use - choose the right fabric.",
   description:
     "Learn the difference between broadcloth and Oxford, and compare poplin and twill by weave, texture, formality, creasing and use.",
   excerpt:
@@ -350,7 +354,7 @@ export const POSTS: PostMeta[] = [
     slug: "how-a-dress-shirt-should-fit-guide",
     title: "How Should a Dress Shirt Fit? Slim, Classic & Athletic",
     metaTitle: "How Should a Dress Shirt Fit? Men's Guide",
-    metaDescription: "Complete dress shirt fit guide. Master the 2-finger collar rule, shoulder seam placement, sleeve length at wrist bone, and eliminating muffin tops.",
+    metaDescription: "Check the 5 fit points - collar, shoulder, sleeve, chest and length - for slim, classic and athletic fits, and fix the mistakes that make a shirt look cheap.",
     description: "Complete dress shirt fit guide. Master the 2-finger collar rule, shoulder seam placement, sleeve length at wrist bone, and eliminating muffin tops.",
     excerpt: "Even an expensive bespoke shirt looks cheap if the fit is off. Learn the 5 exact anatomical checkpoints for a perfect dress shirt fit.",
     leadExcerpt: "Even an expensive bespoke shirt looks cheap if the fit is off. Learn the 5 exact anatomical checkpoints for a perfect dress shirt fit.",
@@ -362,7 +366,7 @@ export const POSTS: PostMeta[] = [
     readTime: "5 min read",
     image: "/mens-shirt-fit-style-portrait.webp",
     imageAlt: "Well-fitted men's shirt across shoulders and torso",
-    related: ["untuckit-shirts-sizing-and-fit-guide", "charles-tyrwhitt-vs-kamakura-dress-shirts", "what-color-shirt-goes-with-navy-pants"],
+    related: ["shirt-size-calculator", "untuckit-shirts-sizing-and-fit-guide", "charles-tyrwhitt-vs-kamakura-dress-shirts", "what-color-shirt-goes-with-navy-pants"],
   },
   {
     slug: "interview-outfit-guide",
@@ -390,7 +394,7 @@ export const POSTS: PostMeta[] = [
   slug: "what-color-shirt-goes-with-black-pants",
   title: "What Color Shirt Goes with Black Pants? 7 Best Matches",
   metaTitle: "What Color Shirt Goes with Black Pants? 7 Colors",
-  metaDescription: "What color shirt goes with black pants for men? Compare white, light blue, grey, cream, camel, olive and burgundy, plus shoe and outfit tips.",
+  metaDescription: "White, grey, cream, olive and burgundy compared for black pants, plus the shoe and belt rules that stop the outfit looking flat. See the 7 best matches.",
   description: "What color shirt goes with black pants for men? Compare white, light blue, grey, cream, camel, olive and burgundy, plus shoe and outfit tips.",
   excerpt: "Discover what color shirt goes with black pants. Explore white, light blue, grey, cream, olive and burgundy combinations, plus shoes and outfit ideas for men.",
   leadExcerpt: "Discover what color shirt goes with black pants. Explore white, light blue, grey, cream, olive and burgundy combinations, plus shoes and outfit ideas for men.",
@@ -527,8 +531,8 @@ export const POSTS: PostMeta[] = [
   {
     slug: "best-white-dress-shirts-for-men",
     title: "Best White Dress Shirts for Men: How to Choose the Right One",
-    metaTitle: "Best White Dress Shirts for Men: Buying Guide",
-    metaDescription: "Compare white dress shirt fabrics, collars, fit, opacity and easy-care features before choosing a shirt for work or formal occasions.",
+    metaTitle: "Best White Dress Shirts for Men: Formal Buying Guide",
+    metaDescription: "Compare formal white dress shirt fabrics, collars, fit, opacity and easy-care features before choosing a shirt for suits, work or formal occasions.",
     description: "A practical buying guide to white dress shirts for men, covering fabric, collar, fit, opacity and care.",
     excerpt: "Choose a white dress shirt by matching its fabric, collar and fit to your dress code and everyday needs.",
     leadExcerpt: "Choose a white dress shirt by matching its fabric, collar and fit to your dress code and everyday needs.",
@@ -545,8 +549,8 @@ export const POSTS: PostMeta[] = [
   {
     slug: "white-button-down-shirts-for-men",
     title: "White Button-Down Shirts for Men: Oxford, Casual and Smart-Casual Guide",
-    metaTitle: "White Button-Down Shirts for Men: Style Guide",
-    metaDescription: "Choose a white button-down shirt for men. Compare Oxford and casual fabrics, collar styles, fit and outfit combinations.",
+    metaTitle: "White Button-Down Shirts for Men: Oxford Casual Guide",
+    metaDescription: "Choose a white Oxford button-down shirt for men: compare Oxford and casual fabrics, collar styles and fit, with chinos-and-jeans outfit ideas.",
     description: "A guide to men's white button-down shirts, including Oxford fabric, fit, styling and buying checks.",
     excerpt: "Learn how to choose and style a white button-down shirt with chinos, jeans and smart-casual outfits.",
     leadExcerpt: "Learn how to choose and style a white button-down shirt with chinos, jeans and smart-casual outfits.",
@@ -563,9 +567,9 @@ export const POSTS: PostMeta[] = [
 
   {
     slug: "christmas-casual-outfits-for-men",
-    title: "Christmas Casual Outfits for Men: 7 Easy Winter Looks",
-    metaTitle: "Christmas Casual Outfits for Men: 7 Easy Looks",
-    metaDescription: "Build a relaxed Christmas outfit with Oxford shirts, flannel, sweaters, chinos, dark jeans and festive Hawaiian shirts. Practical men's looks for casual holiday gatherings.",
+    title: "Christmas Casual Outfits for Men: 7 Easy House-Party Looks",
+    metaTitle: "Christmas Casual Outfits for Men: 7 House-Party Looks",
+    metaDescription: "Seven easy casual Christmas outfits for men - Oxford shirts, chinos, flannel and knitwear with shoe pairings for house parties and family days. Pick a look.",
     description: "A practical guide to casual Christmas outfits for men, with shirt-led combinations, winter layers, trousers, footwear, restrained festive colors and tropical Christmas shirt styling.",
     excerpt: "Find easy casual Christmas outfits for men, from Oxford shirts and chinos to flannel, knitwear, dark denim and Christmas Hawaiian shirts.",
     leadExcerpt: "Find easy casual Christmas outfits for men, from Oxford shirts and chinos to flannel, knitwear, dark denim and Christmas Hawaiian shirts.",
@@ -581,9 +585,9 @@ export const POSTS: PostMeta[] = [
   },
   {
     slug: "christmas-dinner-outfits-for-men",
-    title: "Christmas Dinner Outfits for Men: What to Wear for Every Setting",
-    metaTitle: "Christmas Dinner Outfits for Men: What to Wear",
-    metaDescription: "Choose the right men's Christmas dinner outfit for family meals, in-laws and restaurants. Compare shirts, knitwear, chinos, tailored trousers and shoes.",
+    title: "Christmas Dinner Outfits for Men: Formal Dinner Looks",
+    metaTitle: "Christmas Dinner Outfits for Men: Formal Dinner Guide",
+    metaDescription: "Plan a dressier Christmas dinner outfit for men, from a smart family meal to an upscale restaurant: dress shirts, knitwear, tailored trousers and shoes.",
     description: "A setting-by-setting guide to men's Christmas dinner outfits, including family meals, dinners with in-laws, upscale restaurants and date nights.",
     excerpt: "Choose a Christmas dinner outfit that fits the venue, from an Oxford shirt and chinos to tailored trousers and a blazer.",
     leadExcerpt: "Choose a Christmas dinner outfit that fits the venue, from an Oxford shirt and chinos to tailored trousers and a blazer.",
@@ -601,7 +605,7 @@ export const POSTS: PostMeta[] = [
     slug: "christmas-outfits-for-men",
     title: "Men's Christmas Outfits: What to Wear for Every Occasion",
     metaTitle: "Men's Christmas Outfits: Complete Style Guide",
-    metaDescription: "Explore men's Christmas outfits for casual gatherings, office parties, smart-casual events and formal dinners, with outfit formulas and color combinations.",
+    metaDescription: "Outfit formulas for family gatherings, office parties, church and formal Christmas dinners - shirts, trousers, shoes and colours for every dress code.",
     description: "A complete men's Christmas outfit guide covering casual, smart-casual, office-party and formal dress codes, plus shirts, trousers, shoes and seasonal colors.",
     excerpt: "Find the right men's Christmas outfit for family gatherings, parties, office events and formal dinners with practical outfit formulas.",
     leadExcerpt: "Find the right men's Christmas outfit for family gatherings, parties, office events and formal dinners with practical outfit formulas.",
@@ -669,13 +673,38 @@ export function getAllPosts(): PostData[] {
 }
 
 export function getRelatedPosts(currentSlug: string, relatedSlugs: string[]): PostMeta[] {
-  const targetSlugs = relatedSlugs && relatedSlugs.length > 0 
-    ? relatedSlugs 
+  const targetSlugs = relatedSlugs && relatedSlugs.length > 0
+    ? relatedSlugs
     : POSTS.filter(p => p.slug !== currentSlug).map(p => p.slug).slice(0, 3);
+
+  // Tool / hub pages that are not blog posts but are valid related targets.
+  const TOOL_PAGES: Record<string, PostMeta> = {
+    "shirt-size-calculator": {
+      slug: "shirt-size-calculator",
+      title: "Shirt Size Calculator: Find Your Dress Shirt Size",
+      metaTitle: "Shirt Size Calculator: Find Your Dress Shirt Size",
+      metaDescription: "Enter your neck, sleeve and chest measurements to find your dress shirt size in US and EU sizing.",
+      primaryKeyword: "shirt size calculator",
+      publishedDate: "2026-12-10",
+      readTime: "2 min read",
+      href: "/shirt-size-calculator",
+    },
+    "color-matcher": {
+      slug: "color-matcher",
+      title: "Color Wheel for Clothes: Interactive Shirt & Pant Color Matcher",
+      metaTitle: "Color Wheel for Clothes: Outfit Color Matcher",
+      metaDescription: "Use our interactive color wheel for clothes to find matching shirt and pant combinations.",
+      primaryKeyword: "color wheel for clothes",
+      publishedDate: "2026-03-15",
+      readTime: "2 min read",
+      href: "/color-matcher",
+    },
+  };
 
   return targetSlugs
     .filter((slug) => slug !== currentSlug)
     .map((slug) => {
+      if (TOOL_PAGES[slug]) return TOOL_PAGES[slug];
       const post = getPostBySlug(slug);
       return post ? post.frontmatter : null;
     })

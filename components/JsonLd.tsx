@@ -50,11 +50,32 @@ export function OrganizationJsonLd({
   const schema = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://shirtsmeer.com/#organization",
     name,
     url,
     logo,
     description,
     sameAs: BRAND_SOCIAL_PROFILES,
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  );
+}
+
+export function WebSiteJsonLd() {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    url: "https://shirtsmeer.com/",
+    name: "ShirtsMeer",
+    inLanguage: "en-US",
+    publisher: {
+      "@id": "https://shirtsmeer.com/#organization",
+    },
   };
 
   return (

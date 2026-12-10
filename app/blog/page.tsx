@@ -7,7 +7,7 @@ import { POSTS } from "@/lib/posts";
 export const metadata: Metadata = {
   title: { absolute: "Men's Shirt & Pants Pairing Guides | ShirtsMeer" },
   description:
-    "Browse styling guides on what color shirts to wear with grey, brown, navy, khaki and olive green pants for work, weekends and special events.",
+    "Browse 26 practical guides on shirt and trouser colours, fabrics, collars, fit and reviews - each with outfit tables and shoe advice. Start with grey pants.",
   alternates: { canonical: "https://shirtsmeer.com/blog" },
 };
 
