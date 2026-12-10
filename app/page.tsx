@@ -53,11 +53,21 @@ export const metadata: Metadata = {
 
 const allPosts = POSTS as any[];
 
-const colorGuides = allPosts
-  .filter((post) =>
-    post.slug?.startsWith("what-color-shirt-goes-with-")
-  )
-  .slice(0, 6);
+// Most-searched pairings first (brown and navy drive the most Search
+// Console impressions); grey and khaki follow — both rank on page 2 and
+// need the homepage prominence. POSTS order is unchanged elsewhere.
+const COLOR_GUIDE_PRIORITY = [
+  "what-color-shirt-goes-with-brown-pants",
+  "what-color-shirt-goes-with-navy-pants",
+  "what-color-shirt-goes-with-grey-pants",
+  "what-color-shirt-goes-with-khaki-pants",
+  "what-color-shirt-goes-with-olive-green-pants",
+  "what-color-shirt-goes-with-black-pants",
+];
+
+const colorGuides = COLOR_GUIDE_PRIORITY.map((slug) =>
+  allPosts.find((post) => post.slug === slug)
+).filter(Boolean);
 
 const featuredSlugs = new Set(colorGuides.map((post) => post.slug));
 

@@ -227,6 +227,33 @@
       ]
     }
   ],
+  "tableCaption": "Khaki pants and shirt colour combinations at a glance",
+  "tableRows": [
+    {
+      "shirtColor": "Deep Navy Blue",
+      "bestFor": "Best Contrast"
+    },
+    {
+      "shirtColor": "Crisp Pure White",
+      "bestFor": "Clean Classic"
+    },
+    {
+      "shirtColor": "Light Sky Blue",
+      "bestFor": "Office Daily"
+    },
+    {
+      "shirtColor": "Washed Denim Chambray",
+      "bestFor": "Casual Texture"
+    },
+    {
+      "shirtColor": "Matte Black Shirt",
+      "bestFor": "Modern Night"
+    },
+    {
+      "shirtColor": "Military Olive",
+      "bestFor": "Earth Tone"
+    }
+  ],
   "faqs": [
     {
       "question": "Does blue go with khaki pants?",
