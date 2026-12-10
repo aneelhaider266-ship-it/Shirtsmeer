@@ -37,7 +37,7 @@ export const metadata: Metadata = {
       {
         url: "https://shirtsmeer.com/navy-shirt-beige-chinos-editorial.webp",
         width: 1200,
-        height: 630,
+        height: 900,
         alt: "ShirtsMeer | Men's Shirt & Pants Color Matching",
       },
     ],

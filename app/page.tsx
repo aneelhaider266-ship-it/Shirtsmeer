@@ -33,12 +33,21 @@ export const metadata: Metadata = {
     title: "Men's Shirt & Pants Color Matching Guide | ShirtsMeer",
     description:
       "Learn how to match men's shirts, pants and shoes. Explore practical color combinations, outfit ideas and thoughtful menswear guides.",
+    images: [
+      {
+        url: "https://shirtsmeer.com/navy-shirt-beige-chinos-editorial.webp",
+        width: 1200,
+        height: 900,
+        alt: "Men's Shirt & Pants Color Matching Guide | ShirtsMeer",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Men's Shirt & Pants Color Matching Guide | ShirtsMeer",
     description:
       "Learn how to match men's shirts, pants and shoes. Explore practical color combinations, outfit ideas and thoughtful menswear guides.",
+    images: ["https://shirtsmeer.com/navy-shirt-beige-chinos-editorial.webp"],
   },
 };
 
