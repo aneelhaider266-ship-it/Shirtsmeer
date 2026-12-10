@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { POSTS } from "@/lib/posts";
 
 const brandSocialLinks = [
   { label: "Instagram", href: "https://www.instagram.com/shirtsmeer/" },
@@ -21,31 +20,24 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Trouser Guides */}
+        {/* Explore */}
         <div>
-          <h3 className="mb-3 text-sm font-semibold text-white">Trouser Guides</h3>
+          <h3 className="mb-3 text-sm font-semibold text-white">Explore</h3>
           <ul className="space-y-2 text-xs">
-            {POSTS.filter((p) => p.slug.startsWith("what-color-shirt-goes-with-")).map((p) => (
-              <li key={p.slug}>
-                <Link href={`/blog/${p.slug}`} className="hover:text-white transition-colors">
-                  {p.shortLabel || p.title}
-                </Link>
-              </li>
-            ))}
+            <li><Link href="/" className="hover:text-white transition-colors">Home</Link></li>
+            <li><Link href="/blog" className="hover:text-white transition-colors">All Style Guides</Link></li>
+            <li><Link href="/color-matcher" className="hover:text-white transition-colors">Color Matcher</Link></li>
           </ul>
         </div>
 
-        {/* Brand Reviews & Technical Guides */}
+        {/* Tools & Guides */}
         <div>
-          <h3 className="mb-3 text-sm font-semibold text-white">Reviews & Guides</h3>
+          <h3 className="mb-3 text-sm font-semibold text-white">Tools &amp; Guides</h3>
           <ul className="space-y-2 text-xs">
-            {POSTS.filter((p) => !p.slug.startsWith("what-color-shirt-goes-with-")).map((p) => (
-              <li key={p.slug}>
-                <Link href={`/blog/${p.slug}`} className="hover:text-white transition-colors">
-                  {p.shortLabel || p.title}
-                </Link>
-              </li>
-            ))}
+            <li><Link href="/shirt-size-calculator" className="hover:text-white transition-colors">Shirt Size Calculator</Link></li>
+            <li><Link href="/shirt-care" className="hover:text-white transition-colors">Shirt Care</Link></li>
+            <li><Link href="/guides/shirt-fit-and-sizing" className="hover:text-white transition-colors">Shirt Fit and Sizing</Link></li>
+            <li><Link href="/guides/shirt-fabric-and-care" className="hover:text-white transition-colors">Shirt Fabric and Care</Link></li>
           </ul>
         </div>
 
