@@ -17,6 +17,21 @@ export const metadata: Metadata = {
     title: "Aneel Haider, Founder & Editor of ShirtsMeer",
     description:
       "Meet Aneel Haider, founder and editor of ShirtsMeer, a men's style publication.",
+    images: [
+      {
+        url: "https://shirtsmeer.com/navy-shirt-beige-chinos-editorial.webp",
+        width: 1200,
+        height: 900,
+        alt: "Aneel Haider, Founder & Editor of ShirtsMeer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Aneel Haider, Founder & Editor of ShirtsMeer",
+    description:
+      "Meet Aneel Haider, founder and editor of ShirtsMeer, a men's style publication.",
+    images: ["https://shirtsmeer.com/navy-shirt-beige-chinos-editorial.webp"],
   },
 };
 
