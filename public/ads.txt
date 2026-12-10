@@ -1,0 +1,3 @@
+# AdSense ads.txt — publisher ID not yet confirmed.
+# Replace the commented line below with your real 16-digit publisher ID, then uncomment it.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

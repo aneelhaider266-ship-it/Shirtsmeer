@@ -3,7 +3,9 @@ import Link from "next/link";
 import { PersonJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Aneel Haider, Founder & Editor of ShirtsMeer",
+  title: {
+    absolute: "Aneel Haider, Founder & Editor of ShirtsMeer",
+  },
   description:
     "Meet Aneel Haider, founder and editor of ShirtsMeer, covering men's clothing guides, color combinations and practical outfit advice.",
   alternates: {

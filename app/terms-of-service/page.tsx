@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | ShirtsMeer",
+  title: "Terms of Service",
   description: "Read the ShirtsMeer terms of service governing access to our menswear color matching matrices, editorial reviews, and style guides.",
   alternates: { canonical: "https://shirtsmeer.com/terms-of-service" },
 };

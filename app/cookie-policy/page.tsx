@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cookie Policy | ShirtsMeer",
+  title: "Cookie Policy",
   description:
     "See how Google Analytics, Microsoft Clarity, Google AdSense and affiliate partners may use cookies and similar technologies on ShirtsMeer.",
   alternates: { canonical: "https://shirtsmeer.com/cookie-policy" },

@@ -2,7 +2,9 @@ import Link from "next/link";
 import { ArrowLeft, Compass } from "lucide-react";
 
 export const metadata = {
-  title: "Page Not Found | ShirtsMeer Men's Style Guides",
+  title: {
+    absolute: "Page Not Found | ShirtsMeer Men's Style Guides",
+  },
   description:
     "The page you requested could not be found. Explore our men's shirt and pant styling guides, color matching matrices, and outfit combination rules.",
 };
