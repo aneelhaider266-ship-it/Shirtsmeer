@@ -9,7 +9,7 @@ import QuickAnswerBox from "@/components/QuickAnswerBox";
 import OutfitTable from "@/components/OutfitTable";
 import ColorSwatch from "@/components/ColorSwatch";
 import FAQAccordion from "@/components/FAQAccordion";
-import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/JsonLd";
+import { ArticleJsonLd, BreadcrumbJsonLd, FAQPageJsonLd } from "@/components/JsonLd";
 import { Calendar, Clock, ChevronRight } from "lucide-react";
 
 interface Props {
@@ -227,6 +227,15 @@ export default async function BlogPostPage({ params }: Props) {
   const relatedSlugs = Array.isArray(frontmatter.related) ? frontmatter.related : [];
   const relatedPosts = getRelatedPosts(slug, relatedSlugs);
 
+  // FAQs for FAQPage schema: exactly the data PostBody renders visibly
+  // (contentData.faqs, otherwise frontmatter faqs). When there is no JSON
+  // body, PostBody renders no FAQs, so nothing is marked up here either.
+  const faqItems: { question: string; answer: string }[] = post.contentData
+    ? Array.isArray(post.contentData.faqs)
+      ? post.contentData.faqs
+      : frontmatter.faqs || []
+    : [];
+
   const activeImage = ARTICLE_IMAGES[slug] || {
     url: typeof frontmatter.image === "string" && frontmatter.image.startsWith("http")
       ? frontmatter.image
@@ -252,6 +261,7 @@ export default async function BlogPostPage({ params }: Props) {
         image={activeImage.url}
       />
       <BreadcrumbJsonLd items={breadcrumbs} />
+      <FAQPageJsonLd items={faqItems} />
 
       {/* Breadcrumb Navigation */}
       <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-slate-500 mb-6">
@@ -349,7 +359,7 @@ export default async function BlogPostPage({ params }: Props) {
             {relatedPosts.map((related: any) => (
               <li key={related.slug}>
                 <Link
-                  href={`/blog/${related.slug}`}
+                  href={related.href || `/blog/${related.slug}`}
                   className="font-medium hover:underline hover:text-blue-800 transition-colors"
                 >
                   {related.title}

@@ -18,7 +18,9 @@ import {
 const SITE_URL = "https://shirtsmeer.com";
 
 export const metadata: Metadata = {
-  title: "Men's Shirt & Pants Color Matching Guide | ShirtsMeer",
+  title: {
+    absolute: "Men's Shirt & Pants Color Matching Guide | ShirtsMeer",
+  },
   description:
     "Learn how to match men's shirts, pants and shoes. Explore practical color combinations, outfit ideas, shirt guides and clothing reviews at ShirtsMeer.",
   alternates: {
@@ -54,25 +56,6 @@ const editorialPosts = allPosts
   .filter((post) => post.slug && !featuredSlugs.has(post.slug))
   .slice(0, 6);
 
-const focusedGuideSlugs = [
-  "dress-pants-with-boots",
-  "linen-pants-men-outfit",
-  "best-white-dress-shirts-for-men",
-  "white-button-down-shirts-for-men",
-  "button-up-vs-button-down-shirt",
-  "best-chinos-and-shirt-combinations-for-men",
-];
-
-const focusedGuides = focusedGuideSlugs
-  .map((slug) => allPosts.find((post) => post.slug === slug))
-  .filter(Boolean);
-
-const homepageArticles = [
-  ...colorGuides,
-  ...editorialPosts,
-  ...focusedGuides,
-];
-
 const homepageStructuredData = {
   "@context": "https://schema.org",
   "@type": "ItemList",
@@ -80,8 +63,8 @@ const homepageStructuredData = {
   description:
     "Explore ShirtsMeer's men's fashion guides, trouser color combinations and practical clothing advice.",
   url: SITE_URL,
-  numberOfItems: homepageArticles.length,
-  itemListElement: homepageArticles.map((post, index) => ({
+  numberOfItems: allPosts.length,
+  itemListElement: allPosts.map((post, index) => ({
     "@type": "ListItem",
     position: index + 1,
     name: post.title || "Men's Style Guide",
@@ -212,11 +195,12 @@ export default function HomePage() {
               id="home-heading"
               className="mb-5 font-serif text-4xl font-bold leading-tight tracking-tight text-[#252923] sm:text-5xl lg:text-6xl"
             >
-              Better Outfits.
-              <span className="block italic text-[#59664D]">
-                Smarter Color Choices.
-              </span>
+              Men&apos;s Shirt &amp; Pants Colour Matching Guide
             </h1>
+
+            <p className="mx-auto mb-5 max-w-2xl font-serif text-xl italic leading-8 text-[#59664D] sm:text-2xl">
+              Better Outfits. Smarter Color Choices.
+            </p>
 
             <p className="mx-auto max-w-2xl text-base leading-8 text-[#686B64] sm:text-lg">
               Discover how to match men's shirts, pants, shoes and accessories

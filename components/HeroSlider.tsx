@@ -11,8 +11,7 @@ const SLIDES = [
     subtitle: "Classic Monochromes & Crisp White Contrast",
     category: "Corporate & Evening",
     link: "/blog/what-color-shirt-goes-with-grey-pants",
-    image:
-      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=1000&q=70",
+    image: "/grey-pants-shirt-combinations.webp",
     alt: "A men's tailored outfit styled with a dress shirt and trousers",
   },
   {
@@ -20,8 +19,7 @@ const SLIDES = [
     subtitle: "The Timeless Royal Standard with Rose & Sky Tones",
     category: "Business Casual",
     link: "/blog/what-color-shirt-goes-with-navy-pants",
-    image:
-      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=1000&q=70",
+    image: "/light-blue-shirt-navy-trousers-editorial.webp",
     alt: "Men's formal clothing and shirt styling",
   },
   {
@@ -29,8 +27,7 @@ const SLIDES = [
     subtitle: "Rugged Elegance with Military Utility & Black Knits",
     category: "Modern Smart Casual",
     link: "/blog/what-color-shirt-goes-with-olive-green-pants",
-    image:
-      "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=1000&q=70",
+    image: "/olive-chinos-cream-shirt-style.webp",
     alt: "Men's casual clothing and wardrobe styling",
   },
   {
@@ -38,8 +35,7 @@ const SLIDES = [
     subtitle: "High-Contrast Sartorial Harmony for Summer & Office",
     category: "Wardrobe Essentials",
     link: "/blog/what-color-shirt-goes-with-khaki-pants",
-    image:
-      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1000&q=70",
+    image: "/navy-shirt-khaki-chinos-style.webp",
     alt: "Men's smart formal outfit styling",
   },
 ];

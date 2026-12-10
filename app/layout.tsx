@@ -4,7 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { OrganizationJsonLd } from "@/components/JsonLd";
+import { OrganizationJsonLd, WebSiteJsonLd } from "@/components/JsonLd";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -33,12 +33,21 @@ export const metadata: Metadata = {
     title: "ShirtsMeer | Men's Shirt & Pants Color Matching",
     description:
       "Master men's color combinations with expert shirt and pants styling guides. Explore verified contrast rules, color swatches, and shoe pairing charts.",
+    images: [
+      {
+        url: "https://shirtsmeer.com/navy-shirt-beige-chinos-editorial.webp",
+        width: 1200,
+        height: 630,
+        alt: "ShirtsMeer | Men's Shirt & Pants Color Matching",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "ShirtsMeer | Men's Shirt & Pants Color Matching",
     description:
       "Master men's color combinations with expert shirt and pants styling guides. Explore verified contrast rules, color swatches, and shoe pairing charts.",
+    images: ["https://shirtsmeer.com/navy-shirt-beige-chinos-editorial.webp"],
   },
   robots: {
     index: true,
@@ -66,6 +75,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
           strategy="beforeInteractive"
         />
+        <WebSiteJsonLd />
         <OrganizationJsonLd
           name="ShirtsMeer"
           url="https://shirtsmeer.com"

@@ -3,9 +3,11 @@ import Link from "next/link";
 import { PersonJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Aneel Haider, Founder & Editor of ShirtsMeer",
+  title: {
+    absolute: "Aneel Haider, Founder & Editor of ShirtsMeer",
+  },
   description:
-    "Meet Aneel Haider, founder and editor of ShirtsMeer, covering men's clothing guides, color combinations and practical outfit advice.",
+    "Meet Aneel Haider, founder and editor of ShirtsMeer — seven-plus years of personal experience in men's shirt styling, outfit coordination and colour combinations.",
   alternates: {
     canonical: "https://shirtsmeer.com/author/aneel-haider",
   },
@@ -48,21 +50,127 @@ export default function AneelHaiderAuthorPage() {
           </p>
           <p className="mt-4 leading-relaxed text-slate-600">
             Aneel Haider is the founder and editor of ShirtsMeer, an independent
-            men's style publication focused on practical clothing guidance,
+            men&apos;s style publication focused on practical clothing guidance,
             shirt-and-trouser color combinations, and everyday outfit decisions.
+          </p>
+          <p className="mt-3 leading-relaxed text-slate-600">
+            He has at least seven years of personal experience and interest in
+            men&apos;s fashion, shirt styling, outfit coordination, and colour
+            combinations. That experience is personal and practical: it comes
+            from following men&apos;s style closely, thinking through everyday
+            outfits, and writing about what works in ordinary situations. It
+            is not presented here as professional employment in the fashion
+            industry, and no formal fashion-industry credentials are claimed.
           </p>
         </header>
 
         <section className="py-8">
           <h2 className="text-xl font-bold text-slate-900">Editorial focus</h2>
           <p className="mt-3 leading-relaxed text-slate-700">
-            ShirtsMeer aims to make men's style easier to apply. Its guides explain
-            color coordination, wardrobe basics, shirt fabrics, fit, and useful
-            clothing choices in clear, practical language.
+            ShirtsMeer aims to make men&apos;s style easier to apply. Its guides
+            explain color coordination, wardrobe basics, shirt fabrics, fit,
+            and useful clothing choices in clear, practical language. The
+            editorial approach prioritizes understandable explanations and
+            useful outfit examples over trend-driven language.
           </p>
           <p className="mt-3 leading-relaxed text-slate-700">
-            The editorial approach prioritizes understandable explanations and
-            useful outfit examples over trend-driven language.
+            Colour matching is the core of the publication. The guides start
+            with the five core trouser colours — grey, navy, brown, khaki,
+            and olive — and work through which shirt colours go with each
+            one, in which situations, and with which shoes. Around that core,
+            ShirtsMeer covers shirt fabrics, collars, fit and sizing, and
+            shirt care, so a reader can move from choosing a colour to
+            choosing a fabric, checking the fit, and looking after the shirt
+            afterwards.
+          </p>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            The questions the guides answer are deliberately practical:
+            whether a chambray shirt works with olive green chinos, how to
+            choose a shirt for grey trousers, and when Oxford cloth is a
+            better choice than poplin or twill. Readers can also try the{" "}
+            <Link href="/color-matcher" className="font-semibold text-blue-700 hover:underline">
+              interactive Color Matcher
+            </Link>{" "}
+            to compare shirt and trouser combinations, and browse the full
+            collection on the{" "}
+            <Link href="/blog" className="font-semibold text-blue-700 hover:underline">
+              guides page
+            </Link>
+            .
+          </p>
+        </section>
+
+        <section className="border-t border-slate-200 py-8">
+          <h2 className="text-xl font-bold text-slate-900">How the guides are built</h2>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            ShirtsMeer&apos;s styling guides use practical color relationships
+            and garment context. For each pairing, the guides consider the
+            lightness and depth of each color, warm or cool undertones,
+            fabric texture, fit, footwear, and the formality of the occasion.
+            A pairing that works for relaxed chinos may not be appropriate
+            for a formal office or an evening event, so the guides explain
+            the context rather than treating every combination as universal.
+          </p>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            The same approach applies to fabrics and fit. The guides consider
+            weave, texture, garment shape, and the way a piece is intended
+            to be worn, and they explain how shoes, belts, and dress codes
+            affect whether an outfit feels casual, smart-casual, or formal.
+            The aim is to explain the reason behind a recommendation in
+            plain language, without assuming specialist tailoring knowledge.
+          </p>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            Colour and contrast sit at the centre of that approach. The
+            guides explain how light, dark, warm, and cool shades work
+            together, where a stronger contrast helps an outfit, and where a
+            softer, closer pairing is the better choice. Rather than giving
+            a single rule for every situation, they show how the same shirt
+            colour can read differently with grey trousers, navy trousers,
+            or olive chinos — and why the occasion and the rest of the
+            outfit change the answer.
+          </p>
+        </section>
+
+        <section className="border-t border-slate-200 py-8">
+          <h2 className="text-xl font-bold text-slate-900">Product research and reviews</h2>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            Brand and product articles are based on the information
+            identified in each guide, such as manufacturers&apos; product
+            descriptions, published fabric specifications, size charts, care
+            instructions, and stated return policies. ShirtsMeer links to
+            relevant brand information where it supports a buying detail.
+            Product specifications, prices, stock, and policies can change,
+            so readers should confirm the current details on the
+            retailer&apos;s page before ordering.
+          </p>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            A research-based comparison is not the same as a hands-on test.
+            Unless an article explicitly says that a product was personally
+            tested, ShirtsMeer does not claim first-hand wear, wash, fit,
+            or durability results. Where a product has not been tested, the
+            guides explain the limits of the available information and focus
+            on helping readers compare the options.
+          </p>
+        </section>
+
+        <section className="border-t border-slate-200 py-8">
+          <h2 className="text-xl font-bold text-slate-900">Who the guides are for</h2>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            ShirtsMeer&apos;s readers include men building a work wardrobe,
+            choosing an outfit for an event, or getting more use from clothes
+            they already own. The guides are written for those everyday
+            decisions, not for keeping up with fast-moving trends.
+          </p>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            The guides are reviewed when important product information
+            changes or a reader identifies a possible error. If you spot an
+            inaccurate detail, a broken source, or an unclear recommendation,
+            please send the page URL and a short explanation through the{" "}
+            <Link href="/contact" className="font-semibold text-blue-700 hover:underline">
+              contact page
+            </Link>
+            . Corrections are assessed and content is updated when the
+            evidence supports a change.
           </p>
           <Link
             href="/blog"
@@ -74,6 +182,11 @@ export default function AneelHaiderAuthorPage() {
 
         <section className="border-t border-slate-200 pt-8">
           <h2 className="text-xl font-bold text-slate-900">Connect with Aneel</h2>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            His TikTok profile describes the aim simply as helping men dress
+            with confidence, through men&apos;s style, clothing guides, and
+            outfit color combinations.
+          </p>
           <ul className="mt-4 flex flex-wrap gap-3">
             {socialLinks.map((profile) => (
               <li key={profile.label}>

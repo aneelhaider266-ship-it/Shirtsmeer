@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import FAQAccordion, { FAQItem } from "@/components/FAQAccordion";
+import type { FAQItem } from "@/components/FAQAccordion";
+import { FAQPageJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions | ShirtsMeer",
-  description: "Answers to the most common questions regarding men's shirt styling, pant color coordination, and fabric choices.",
+  title: "Frequently Asked Questions",
+  description: "Answers to common questions about men's shirt styling, pant colour coordination, fabric choices, collar shapes, and matching belts and shoes.",
   alternates: { canonical: "https://shirtsmeer.com/faq" },
 };
 
@@ -34,12 +35,42 @@ const SITE_FAQS: FAQItem[] = [
 export default function FAQPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12 md:py-16">
+      <FAQPageJsonLd items={SITE_FAQS} />
       <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">Frequently Asked Questions</h1>
       <p className="text-slate-600 text-base mb-8 max-w-2xl leading-relaxed">
         Common questions regarding masculine color theory, shirt fabrics, and trouser coordination answered by our editorial team.
       </p>
 
-      <FAQAccordion items={SITE_FAQS} />
+      {/* Rendered inline (same questions, answers and accordion markup as
+          FAQAccordion) so this page has no duplicate "Frequently Asked
+          Questions" H2: FAQAccordion hard-codes that heading and lives
+          outside this page's scope. */}
+      <section className="my-10" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" className="text-2xl font-bold text-slate-900 mb-6 tracking-tight">
+          Common shirt and styling questions
+        </h2>
+        <div className="space-y-4">
+          {SITE_FAQS.map((item, idx) => (
+            <details
+              key={idx}
+              className="group rounded-lg border border-slate-200 bg-white p-4 transition-colors open:bg-slate-50 open:border-slate-300"
+            >
+              <summary className="flex cursor-pointer items-center justify-between font-semibold text-slate-900 group-open:text-blue-600 list-none">
+                <span className="text-base md:text-lg">{item.question}</span>
+                <span
+                  className="ml-4 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full border border-slate-200 text-xs text-slate-500 transition-transform group-open:rotate-180"
+                  aria-hidden="true"
+                >
+                  ▼
+                </span>
+              </summary>
+              <div className="mt-3 border-t border-slate-200 pt-3 text-sm md:text-base leading-relaxed text-slate-700">
+                <p>{item.answer}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </section>
 
       <div className="mt-12 p-6 bg-slate-50 border border-slate-200 rounded-xl">
         <h2 className="text-base font-bold text-slate-900 mb-2">Need a specific outfit formula?</h2>

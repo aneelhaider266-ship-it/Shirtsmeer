@@ -1,8 +1,16 @@
 
 import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import Link from "next/link";
-import ColorMatcherTool from "@/components/ColorMatcherTool";
 import FAQAccordion, { FAQItem } from "@/components/FAQAccordion";
+import { FAQPageJsonLd } from "@/components/JsonLd";
+
+// Lazy-load the interactive tool code; the static combinations table below
+// stays server-rendered so crawlers can read it.
+const ColorMatcherTool = dynamic(() => import("@/components/ColorMatcherTool"), {
+  ssr: true,
+  loading: () => <p className="text-center text-slate-500">Loading color matcher…</p>,
+});
 
 export const metadata: Metadata = {
   title: "Color Wheel for Clothes: Outfit Color Matcher",
@@ -78,6 +86,7 @@ export default function ColorMatcherPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema) }}
       />
+      <FAQPageJsonLd items={TOOL_FAQS} />
 
       {/* Header */}
       <header className="text-center max-w-3xl mx-auto mb-8">
@@ -94,6 +103,129 @@ export default function ColorMatcherPage() {
 
       {/* Interactive Tool Component */}
       <ColorMatcherTool />
+
+      {/* Static recommended combinations (server-rendered for crawlers) */}
+      <section
+        className="mt-14 rounded-2xl border border-slate-200 bg-white p-6 sm:p-10"
+        aria-labelledby="recommended-combinations-heading"
+      >
+        <h2
+          id="recommended-combinations-heading"
+          className="text-2xl font-bold text-slate-900 mb-3"
+        >
+          Recommended shirt and pant combinations
+        </h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          A quick reference for the combinations covered in the guides and
+          answers on this page. Use the tool above to explore them
+          interactively.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[640px] border-collapse text-left text-sm leading-relaxed text-slate-700">
+            <caption className="sr-only">
+              Recommended shirt, pant and shoe combinations from the
+              ShirtsMeer color guides
+            </caption>
+            <thead>
+              <tr className="border-b border-slate-200 text-slate-900">
+                <th scope="col" className="py-3 pr-4 font-bold">
+                  Trousers
+                </th>
+                <th scope="col" className="py-3 pr-4 font-bold">
+                  Recommended shirt
+                </th>
+                <th scope="col" className="py-3 font-bold">
+                  Shoes &amp; notes
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-slate-100 align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  <Link
+                    href="/blog/what-color-shirt-goes-with-grey-pants"
+                    className="text-blue-600 font-medium hover:underline"
+                  >
+                    Grey pants
+                  </Link>
+                </td>
+                <td className="py-3 pr-4">
+                  Crisp white shirt; cool pastels
+                </td>
+                <td className="py-3">
+                  Textured weaves also work — grey carries low chromatic
+                  competition
+                </td>
+              </tr>
+              <tr className="border-b border-slate-100 align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  <Link
+                    href="/blog/what-color-shirt-goes-with-navy-pants"
+                    className="text-blue-600 font-medium hover:underline"
+                  >
+                    Midnight navy trousers
+                  </Link>
+                </td>
+                <td className="py-3 pr-4">
+                  Crisp white button-down shirt; cool pastels
+                </td>
+                <td className="py-3">
+                  Black oxfords or dark brown leather
+                </td>
+              </tr>
+              <tr className="border-b border-slate-100 align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  Charcoal grey trousers
+                </td>
+                <td className="py-3 pr-4">
+                  Crisp white button-down shirt
+                </td>
+                <td className="py-3">
+                  Black oxfords or dark brown leather
+                </td>
+              </tr>
+              <tr className="border-b border-slate-100 align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  <Link
+                    href="/blog/what-color-shirt-goes-with-brown-pants"
+                    className="text-blue-600 font-medium hover:underline"
+                  >
+                    Rich chocolate brown pants
+                  </Link>
+                </td>
+                <td className="py-3 pr-4">Sky blue chambray shirt</td>
+                <td className="py-3">
+                  Complementary contrast — blue&apos;s cool undertones balance
+                  brown&apos;s warm base
+                </td>
+              </tr>
+              <tr className="border-b border-slate-100 align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  <Link
+                    href="/blog/what-color-shirt-goes-with-khaki-pants"
+                    className="text-blue-600 font-medium hover:underline"
+                  >
+                    Classic tan khaki chinos
+                  </Link>
+                </td>
+                <td className="py-3 pr-4">Deep navy button-up shirt</td>
+                <td className="py-3">
+                  Cognac or walnut loafers, or clean white sneakers
+                </td>
+              </tr>
+              <tr className="align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  Light khaki pants
+                </td>
+                <td className="py-3 pr-4">Matte black shirt</td>
+                <td className="py-3">
+                  Clean black leather Chelsea boots
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       {/* In-Depth Informational Guide */}
       <article className="prose prose-slate max-w-none text-slate-800 leading-relaxed mt-14 bg-slate-50 p-6 sm:p-10 rounded-2xl border border-slate-200">
