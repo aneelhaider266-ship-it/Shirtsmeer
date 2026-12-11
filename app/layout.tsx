@@ -79,7 +79,7 @@ export default function RootLayout({
         <OrganizationJsonLd
           name="ShirtsMeer"
           url="https://shirtsmeer.com"
-          logo="https://shirtsmeer.com/images/shirtsmeer-logo.webp"
+          logo="https://shirtsmeer.com/icon"
           description="A technical, research-backed men's style and shirt-pants color coordination publication."
         />
 

@@ -153,8 +153,8 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     alt: "Editorial menswear image for the white button-down shirt guide",
   },
   "christmas-casual-outfits-for-men": {
-    url: "/christmas-hawaiian-shirt-men.webp",
-    alt: "Man wearing a red Christmas Hawaiian shirt with tropical Santa and palm tree prints",
+    url: "/forest-green-shirt-chinos-editorial.webp",
+    alt: "Forest-green shirt styled with chinos for a relaxed winter outfit",
   },
   "christmas-dinner-outfits-for-men": {
     url: "/white-shirt-navy-pants-style.webp",
