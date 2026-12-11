@@ -123,6 +123,7 @@ export const POSTS: PostMeta[] = [
     "what-color-shirt-goes-with-navy-pants",
     "what-color-shirt-goes-with-brown-pants",
     "what-color-shirt-goes-with-khaki-pants",
+    "what-color-pants-go-with-grey-shirt",
     "poplin-vs-twill-vs-oxford-shirt-fabrics"
   ],
 },
@@ -311,7 +312,7 @@ export const POSTS: PostMeta[] = [
     readTime: "5 min read",
     image: "/forest-green-shirt-grey-trousers-outfit.webp",
     imageAlt: "Close-up of a dark green button-down shirt collar and placket",
-    related: ["charles-tyrwhitt-vs-kamakura-dress-shirts", "collars-and-co-dress-collar-polo-review", "how-a-dress-shirt-should-fit-guide"],
+    related: ["button-up-vs-button-down-shirt", "charles-tyrwhitt-vs-kamakura-dress-shirts", "collars-and-co-dress-collar-polo-review", "how-a-dress-shirt-should-fit-guide"],
   },
 {
   slug: "poplin-vs-twill-vs-oxford-shirt-fabrics",
@@ -381,14 +382,14 @@ export const POSTS: PostMeta[] = [
     slug: "interview-outfit-guide",
     title: "Interview Outfit: Best Work Interview Outfits for Men",
     metaTitle: "Men's Interview Outfits: What to Wear",
-    metaDescription: "Master your next job interview with our complete interview outfit guide. Discover simple interview attire, business casual rules, and shoe pairings.",
+    metaDescription: "Corporate roles: charcoal or navy suit, white shirt, black Oxfords. Business casual: navy blazer, chinos and loafers. Interview outfits by dress code.",
     description: "Master your next job interview with our complete interview outfit guide. Discover simple interview attire, business casual rules, and shoe pairings.",
     excerpt: "Master your next job interview with our complete interview outfit guide. Discover simple interview attire, business casual rules, and shoe pairings.",
     leadExcerpt: "Master your next job interview with our complete interview outfit guide. Discover simple interview attire, business casual rules, and shoe pairings.",
     shortLabel: "Interview Outfits",
     primaryKeyword: "interview outfit",
     publishedDate: "2026-03-29",
-    updatedDate: "2026-03-29",
+    updatedDate: "2026-12-11",
     date: "2026-03-29",
     readTime: "7 min read",
     image: "/white-shirt-navy-pants-editorial.webp",
@@ -418,6 +419,7 @@ export const POSTS: PostMeta[] = [
   related: [
     "what-color-shirt-goes-with-grey-pants",
     "what-color-shirt-goes-with-navy-pants",
+    "what-color-pants-go-with-grey-shirt",
     "interview-outfit-guide"
   ]
 },

@@ -39,7 +39,7 @@ export function PersonJsonLd() {
 export function OrganizationJsonLd({
   name = "ShirtsMeer",
   url = "https://shirtsmeer.com",
-  logo = "https://shirtsmeer.com/images/shirtsmeer-logo.webp",
+  logo = "https://shirtsmeer.com/icon",
   description = "A technical, research-backed men's style and shirt-pants color coordination publication.",
 }: {
   name?: string;
@@ -130,7 +130,7 @@ export function ArticleJsonLd({
       "@type": "WebPage",
       "@id": url,
     },
-    image,
+    image: image.startsWith("http") ? image : `https://shirtsmeer.com${image}`,
     datePublished,
     dateModified: dateModified || datePublished,
     author: {
@@ -144,7 +144,7 @@ export function ArticleJsonLd({
       name: "ShirtsMeer",
       logo: {
         "@type": "ImageObject",
-        url: "https://shirtsmeer.com/images/shirtsmeer-logo.webp",
+        url: "https://shirtsmeer.com/icon",
       },
     },
   };

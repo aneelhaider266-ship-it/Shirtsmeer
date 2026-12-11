@@ -55,6 +55,13 @@ const nextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return [
+      // /favicon.ico 404s (binary icon cannot be committed via current
+      // tooling); serve the generated brand icon instead.
+      { source: "/favicon.ico", destination: "/icon" },
+    ];
+  },
   async redirects() {
     return [
       {
