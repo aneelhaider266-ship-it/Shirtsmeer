@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
 };
 
-const DRAFT_GUIDES = [
+const CARE_GUIDES = [
   {
     slug: "ring-around-the-collar",
     title: "How to Remove Ring Around the Collar from a Dress Shirt",
@@ -40,7 +40,7 @@ const DRAFT_GUIDES = [
     slug: "red-wine-stains-shirt",
     title: "How to Remove Red Wine Stains from a Shirt",
     description:
-      "Blot, lift the wine with salt or baking soda, rinse with cold water, then pre-treat and wash as the care label directs.",
+      "Blot, flush with cold water, pre-treat with detergent, and wash as the care label directs.",
   },
   {
     slug: "how-to-iron-a-dress-shirt",
@@ -88,23 +88,29 @@ export default function ShirtCarePage() {
 
       <section aria-labelledby="care-guides-heading">
         <h2 id="care-guides-heading" className="text-2xl font-bold text-slate-900 mb-2">
-          Care guides in preparation
+          Care guides
         </h2>
         <p className="text-sm text-slate-600 mb-6">
-          The guides below are drafts being prepared for publication. Check back soon for the full
-          step-by-step versions.
+          Start with the stain or care task you need, then follow the step-by-step guide.
         </p>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-          {DRAFT_GUIDES.map((guide) => (
+          {CARE_GUIDES.map((guide) => (
             <article
               key={guide.slug}
               className="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm"
             >
-              <span className="inline-block bg-amber-100 text-amber-800 px-2.5 py-0.5 rounded-full text-xs font-semibold mb-3">
-                Draft
-              </span>
-              <h3 className="text-lg font-bold text-slate-900 leading-snug mb-2">{guide.title}</h3>
+              <h3 className="text-lg font-bold text-slate-900 leading-snug mb-2">
+                <Link href={`/blog/${guide.slug}`} className="hover:text-blue-700 hover:underline">
+                  {guide.title}
+                </Link>
+              </h3>
               <p className="text-sm leading-relaxed text-slate-600">{guide.description}</p>
+              <Link
+                href={`/blog/${guide.slug}`}
+                className="mt-4 inline-block text-sm font-semibold text-blue-600 hover:underline hover:text-blue-800"
+              >
+                Read the guide
+              </Link>
             </article>
           ))}
         </div>
