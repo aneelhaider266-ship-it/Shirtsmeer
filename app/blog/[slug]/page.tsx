@@ -164,6 +164,30 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     url: "/smart-casual-shirt-trouser-look.webp",
     alt: "Smart-casual men's shirt and trouser combination for a holiday gathering",
   },
+  "ring-around-the-collar": {
+    url: "/forest-green-shirt-grey-trousers-outfit.webp",
+    alt: "Close-up of a dark green button-down shirt collar and placket",
+  },
+  "yellow-underarm-stains": {
+    url: "/white-shirt-navy-pants-editorial.webp",
+    alt: "White dress shirt paired with navy tailored trousers",
+  },
+  "how-to-wash-a-dress-shirt": {
+    url: "/white-shirt-olive-trousers-outfit.webp",
+    alt: "White shirt paired with olive green trousers",
+  },
+  "coffee-stains-white-shirt": {
+    url: "/white-shirt-navy-pants-combination.webp",
+    alt: "White shirt paired with navy trousers",
+  },
+  "red-wine-stains-shirt": {
+    url: "/white-shirt-navy-pants-style.webp",
+    alt: "White shirt and navy trousers for a smart dinner outfit",
+  },
+  "how-to-iron-a-dress-shirt": {
+    url: "/mens-shirt-fit-style-portrait.webp",
+    alt: "Well-fitted men's shirt across shoulders and torso",
+  },
 };
 
 export async function generateStaticParams() {

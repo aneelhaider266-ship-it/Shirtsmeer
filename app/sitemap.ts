@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/author/aneel-haider`, lastModified: new Date("2026-11-16"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/contact`, lastModified: new Date("2026-03-15"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/faq`, lastModified: new Date("2026-12-08"), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/shirt-care`, lastModified: new Date("2026-12-10"), changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/shirt-care`, lastModified: new Date("2026-12-11"), changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/shirt-size-calculator`, lastModified: new Date("2026-12-10"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/guides/shirt-fit-and-sizing`, lastModified: new Date("2026-12-10"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/guides/shirt-fabric-and-care`, lastModified: new Date("2026-12-10"), changeFrequency: "monthly", priority: 0.7 },
