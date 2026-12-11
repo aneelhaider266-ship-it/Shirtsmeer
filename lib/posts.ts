@@ -41,6 +41,8 @@ const SLUG_TO_JSON: Record<string, string> = {
   "coffee-stains-white-shirt": "coffee-stains-white-shirt.json",
   "red-wine-stains-shirt": "red-wine-stains-shirt.json",
   "how-to-iron-a-dress-shirt": "how-to-iron-a-dress-shirt.json",
+  "what-color-shirt-goes-with-blue-jeans": "what-color-shirt-goes-with-blue-jeans.json",
+  "dress-pants-with-sneakers": "dress-pants-with-sneakers.json",
 };
 
 
@@ -168,7 +170,7 @@ export const POSTS: PostMeta[] = [
     readTime: "7 min read",
     image: "/white-shirt-navy-pants-combination.webp",
     imageAlt: "White shirt paired with navy trousers",
-    related: ["what-color-shirt-goes-with-grey-pants", "what-color-shirt-goes-with-khaki-pants", "color-matcher", "collars-and-co-dress-collar-polo-review", "how-a-dress-shirt-should-fit-guide"],
+    related: ["what-color-shirt-goes-with-grey-pants", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-blue-jeans", "color-matcher", "collars-and-co-dress-collar-polo-review", "how-a-dress-shirt-should-fit-guide"],
   },
   {
     slug: "what-color-shirt-goes-with-khaki-pants",
@@ -441,6 +443,7 @@ export const POSTS: PostMeta[] = [
     image: "/dress-pants-with-boots-men-guide.webp",
     imageAlt: "Man wearing charcoal dress pants with dark brown leather boots",
     related: [
+      "dress-pants-with-sneakers",
       "what-color-shirt-goes-with-grey-pants",
       "what-color-shirt-goes-with-khaki-pants",
       "interview-outfit-guide",
@@ -573,7 +576,7 @@ export const POSTS: PostMeta[] = [
     readTime: "8 min read",
     image: "/smart-casual-shirt-trouser-look.webp",
     imageAlt: "White casual shirt styled with tailored trousers",
-    related: ["button-up-vs-button-down-shirt", "best-white-dress-shirts-for-men", "poplin-vs-twill-vs-oxford-shirt-fabrics"]
+    related: ["button-up-vs-button-down-shirt", "best-white-dress-shirts-for-men", "poplin-vs-twill-vs-oxford-shirt-fabrics", "what-color-shirt-goes-with-blue-jeans"]
   },
 
   {
@@ -737,6 +740,42 @@ export const POSTS: PostMeta[] = [
     image: "/mens-shirt-fit-style-portrait.webp",
     imageAlt: "Well-fitted men's shirt across shoulders and torso",
     related: ["how-to-wash-a-dress-shirt", "how-a-dress-shirt-should-fit-guide", "poplin-vs-twill-vs-oxford-shirt-fabrics", "mens-shirt-collar-types-guide"],
+  },
+  {
+    slug: "what-color-shirt-goes-with-blue-jeans",
+    title: "What Color Shirt Goes With Blue Jeans? Best Colors by Wash",
+    metaTitle: "What Color Shirt Goes With Blue Jeans?",
+    metaDescription: "White, light blue, pink, olive and burgundy are the best shirts for blue jeans. See the best colours for light, mid and dark wash, plus shoes.",
+    description: "Find the best shirt colors for blue jeans by wash: navy and olive for light blue jeans, white and pink for mid-blue, and light shirts for dark indigo.",
+    excerpt: "Match your shirt to your denim wash: the best colors for light, mid and dark blue jeans, combinations to avoid, and shoe pairings.",
+    leadExcerpt: "Match your shirt to your denim wash: the best colors for light, mid and dark blue jeans, combinations to avoid, and shoe pairings.",
+    shortLabel: "Blue Jeans Combinations",
+    primaryKeyword: "what color shirt goes with blue jeans",
+    publishedDate: "2026-12-11",
+    updatedDate: "2026-12-11",
+    date: "2026-12-11",
+    readTime: "8 min read",
+    image: "/navy-chinos-blue-shirt.webp",
+    imageAlt: "Blue shirt styled with navy chinos",
+    related: ["what-color-shirt-goes-with-navy-pants", "what-color-shirt-goes-with-black-pants", "white-button-down-shirts-for-men", "button-up-vs-button-down-shirt", "color-matcher"],
+  },
+  {
+    slug: "dress-pants-with-sneakers",
+    title: "Dress Pants With Sneakers: How to Wear Them Well",
+    metaTitle: "Dress Pants With Sneakers for Men: How to Wear Them",
+    metaDescription: "Yes, dress pants work with clean, minimal sneakers and little or no break. See which sneakers, colours and occasions work — and which do not.",
+    description: "A practical guide to wearing dress pants with sneakers: which sneakers work, trouser length and break, color combinations, socks and occasions to avoid.",
+    excerpt: "Wear dress pants with sneakers without looking sloppy: minimal sneaker choices, trouser break, color combinations and occasion rules.",
+    leadExcerpt: "Wear dress pants with sneakers without looking sloppy: minimal sneaker choices, trouser break, color combinations and occasion rules.",
+    shortLabel: "Dress Pants & Sneakers",
+    primaryKeyword: "dress pants with sneakers",
+    publishedDate: "2026-12-11",
+    updatedDate: "2026-12-11",
+    date: "2026-12-11",
+    readTime: "8 min read",
+    image: "/smart-casual-shirt-trouser-look.webp",
+    imageAlt: "Casual shirt styled with tailored trousers",
+    related: ["dress-pants-with-boots", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-grey-pants", "best-chinos-and-shirt-combinations-for-men", "color-matcher"],
   },
 ];
 

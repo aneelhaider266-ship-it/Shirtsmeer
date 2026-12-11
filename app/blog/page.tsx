@@ -7,7 +7,7 @@ import { POSTS } from "@/lib/posts";
 export const metadata: Metadata = {
   title: { absolute: "Men's Shirt & Pants Pairing Guides | ShirtsMeer" },
   description:
-    "Browse 32 practical guides on shirt and trouser colours, fabrics, collars, fit, reviews and shirt care. Start with grey pants or a stain-removal guide.",
+    "Browse 34 practical guides on shirt and trouser colours, fabrics, collars, fit, reviews and shirt care. Start with grey pants or a stain-removal guide.",
   alternates: { canonical: "https://shirtsmeer.com/blog" },
 };
 

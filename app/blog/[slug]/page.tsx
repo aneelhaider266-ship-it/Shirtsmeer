@@ -188,6 +188,14 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     url: "/mens-shirt-fit-style-portrait.webp",
     alt: "Well-fitted men's shirt across shoulders and torso",
   },
+  "what-color-shirt-goes-with-blue-jeans": {
+    url: "/navy-chinos-blue-shirt.webp",
+    alt: "Blue shirt styled with navy chinos",
+  },
+  "dress-pants-with-sneakers": {
+    url: "/smart-casual-shirt-trouser-look.webp",
+    alt: "Casual shirt styled with tailored trousers",
+  },
 };
 
 export async function generateStaticParams() {

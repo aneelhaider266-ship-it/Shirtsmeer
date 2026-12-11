@@ -238,7 +238,7 @@ export default function ColorMatcherPage() {
                   Clean, fresh contrast; navy or black for a darker look
                 </td>
               </tr>
-              <tr className="align-top">
+              <tr className="border-b border-slate-100 align-top">
                 <td className="py-3 pr-4 font-medium text-slate-900">
                   <Link
                     href="/blog/what-color-shirt-goes-with-black-pants"
@@ -252,6 +252,22 @@ export default function ColorMatcherPage() {
                 </td>
                 <td className="py-3">
                   Reliable for the office; black leather shoes
+                </td>
+              </tr>
+              <tr className="align-top">
+                <td className="py-3 pr-4 font-medium text-slate-900">
+                  <Link
+                    href="/blog/what-color-shirt-goes-with-blue-jeans"
+                    className="text-blue-600 font-medium hover:underline"
+                  >
+                    Blue jeans
+                  </Link>
+                </td>
+                <td className="py-3 pr-4">
+                  White shirt; navy or olive with light wash
+                </td>
+                <td className="py-3">
+                  Match contrast to the wash; white sneakers or brown loafers
                 </td>
               </tr>
             </tbody>
