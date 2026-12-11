@@ -147,9 +147,9 @@ export const POSTS: PostMeta[] = [
 },
   {
     slug: "what-color-shirt-goes-with-navy-pants",
-    title: "What Color Shirt Goes with Navy Pants? 7 Best Combinations",
-    metaTitle: "What Color Shirt Goes with Navy Pants? 7 Colors",
-    metaDescription: "White, light blue, pink, grey and sage are the best shirts for navy pants. See all 7 combinations, with office and weekend outfits and shoe advice.",
+    title: "What Color Shirt Goes with Navy Pants? 6 Best Combinations",
+    metaTitle: "What Color Shirt Goes with Navy Pants? 6 Colors",
+    metaDescription: "White, light blue, pink, grey and sage are the best shirts for navy pants. See all 6 combinations, with office and weekend outfits and shoe advice.",
     description: "What color shirt goes with navy blue pants? Compare white, pale blue, pink, light grey and sage, with outfit ideas for work and smart-casual occasions.",
     excerpt: "Find the best shirt colors for navy pants, including white, light blue, pink, grey and sage, with outfit ideas for work and weekends.",
     leadExcerpt: "Find the best shirt colors for navy pants, including white, light blue, pink, grey and sage, with outfit ideas for work and weekends.",
