@@ -43,6 +43,7 @@ const SLUG_TO_JSON: Record<string, string> = {
   "how-to-iron-a-dress-shirt": "how-to-iron-a-dress-shirt.json",
   "what-color-shirt-goes-with-blue-jeans": "what-color-shirt-goes-with-blue-jeans.json",
   "dress-pants-with-sneakers": "dress-pants-with-sneakers.json",
+  "what-color-pants-go-with-blue-shirt": "what-color-pants-go-with-blue-shirt.json",
 };
 
 
@@ -170,7 +171,7 @@ export const POSTS: PostMeta[] = [
     readTime: "7 min read",
     image: "/white-shirt-navy-pants-combination.webp",
     imageAlt: "White shirt paired with navy trousers",
-    related: ["what-color-shirt-goes-with-grey-pants", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-blue-jeans", "color-matcher", "collars-and-co-dress-collar-polo-review", "how-a-dress-shirt-should-fit-guide"],
+    related: ["what-color-shirt-goes-with-grey-pants", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-blue-jeans", "what-color-pants-go-with-blue-shirt", "color-matcher", "collars-and-co-dress-collar-polo-review", "how-a-dress-shirt-should-fit-guide"],
   },
   {
     slug: "what-color-shirt-goes-with-khaki-pants",
@@ -516,6 +517,7 @@ export const POSTS: PostMeta[] = [
     image: "/white-shirt-olive-trousers-outfit.webp",
     imageAlt: "White shirt paired with olive green trousers",
     related: [
+      "what-color-pants-go-with-blue-shirt",
       "what-color-shirt-goes-with-grey-pants",
       "what-color-shirt-goes-with-black-pants",
       "what-color-shirt-goes-with-khaki-pants",
@@ -757,7 +759,7 @@ export const POSTS: PostMeta[] = [
     readTime: "8 min read",
     image: "/navy-chinos-blue-shirt.webp",
     imageAlt: "Blue shirt styled with navy chinos",
-    related: ["what-color-shirt-goes-with-navy-pants", "what-color-shirt-goes-with-black-pants", "white-button-down-shirts-for-men", "button-up-vs-button-down-shirt", "color-matcher"],
+    related: ["what-color-pants-go-with-blue-shirt", "what-color-shirt-goes-with-navy-pants", "what-color-shirt-goes-with-black-pants", "white-button-down-shirts-for-men", "button-up-vs-button-down-shirt", "color-matcher"],
   },
   {
     slug: "dress-pants-with-sneakers",
@@ -776,6 +778,24 @@ export const POSTS: PostMeta[] = [
     image: "/smart-casual-shirt-trouser-look.webp",
     imageAlt: "Casual shirt styled with tailored trousers",
     related: ["dress-pants-with-boots", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-grey-pants", "best-chinos-and-shirt-combinations-for-men", "color-matcher"],
+  },
+  {
+    slug: "what-color-pants-go-with-blue-shirt",
+    title: "What Color Pants Go With a Blue Shirt? Men's Combinations by Shade",
+    metaTitle: "What Color Pants Go With a Blue Shirt?",
+    metaDescription: "Navy, khaki, grey, stone and olive pants all work with a blue shirt — see the best combinations for light, mid and dark blue shades, plus jeans and shoes.",
+    description: "A shade-by-shade guide to pairing men's blue shirts with trousers and jeans: light blue with navy and charcoal, navy shirts with khaki and stone, plus shoes and combinations to avoid.",
+    excerpt: "Match your trousers to your blue shirt shade: light blue with navy, mid-blue with stone, navy with khaki — plus jeans, shoes and combinations to avoid.",
+    leadExcerpt: "Match your trousers to your blue shirt shade: light blue with navy, mid-blue with stone, navy with khaki — plus jeans, shoes and combinations to avoid.",
+    shortLabel: "Blue Shirt Pairings",
+    primaryKeyword: "what color pants go with a blue shirt",
+    publishedDate: "2026-12-12",
+    updatedDate: "2026-12-12",
+    date: "2026-12-12",
+    readTime: "8 min read",
+    image: "/navy-shirt-beige-chinos-editorial.webp",
+    imageAlt: "Navy shirt paired with beige chinos",
+    related: ["what-color-shirt-goes-with-blue-jeans", "what-color-shirt-goes-with-navy-pants", "what-color-pants-go-with-grey-shirt", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-grey-pants", "color-matcher"],
   },
 ];
 

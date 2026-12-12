@@ -208,7 +208,14 @@ export default function ColorMatcherPage() {
                     Classic tan khaki chinos
                   </Link>
                 </td>
-                <td className="py-3 pr-4">Deep navy button-up shirt</td>
+                <td className="py-3 pr-4">
+                  <Link
+                    href="/blog/what-color-pants-go-with-blue-shirt"
+                    className="text-blue-600 font-medium hover:underline"
+                  >
+                    Deep navy button-up shirt
+                  </Link>
+                </td>
                 <td className="py-3">
                   Cognac or walnut loafers, or clean white sneakers
                 </td>
