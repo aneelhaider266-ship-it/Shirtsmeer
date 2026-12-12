@@ -196,6 +196,10 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     url: "/smart-casual-shirt-trouser-look.webp",
     alt: "Casual shirt styled with tailored trousers",
   },
+  "what-color-pants-go-with-blue-shirt": {
+    url: "/navy-shirt-beige-chinos-editorial.webp",
+    alt: "Navy shirt paired with beige chinos",
+  },
 };
 
 export async function generateStaticParams() {
