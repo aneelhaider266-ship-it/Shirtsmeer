@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f2340"/><stop offset="1" stop-color="#1b3a66"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.72" cy="0.34" r="0.55">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<rect width="1200" height="800" fill="url(#glow)"/>
+<circle cx="1050" cy="90" r="210" fill="none" stroke="#c9a45c" stroke-opacity="0.25" stroke-width="1.5"/>
+<circle cx="1050" cy="90" r="150" fill="none" stroke="#c9a45c" stroke-opacity="0.18" stroke-width="1.5"/>
+<g transform="translate(760,286) scale(0.98)">
+<path d="M-70,-150 L-150,-118 L-212,28 L-138,58 L-118,18 L-118,168 Q-118,182 -104,182 L104,182 Q118,182 118,168 L118,18 L138,58 L212,28 L150,-118 L70,-150 Q36,-112 0,-112 Q-36,-112 -70,-150 Z"
+ fill="#fdfcf9" stroke="#c3ccd9" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-70,-150 L0,-86 L70,-150 L44,-162 L0,-122 L-44,-162 Z" fill="#eef1f6" stroke="#c3ccd9" stroke-width="3" stroke-linejoin="round"/>
+<line x1="0" y1="-86" x2="0" y2="182" stroke="#c3ccd9" stroke-width="3"/>
+<circle cx="0" cy="-40" r="6" fill="#ffffff" stroke="#c3ccd9" stroke-width="2.5"/><circle cx="0" cy="8" r="6" fill="#ffffff" stroke="#c3ccd9" stroke-width="2.5"/><circle cx="0" cy="56" r="6" fill="#ffffff" stroke="#c3ccd9" stroke-width="2.5"/><circle cx="0" cy="104" r="6" fill="#ffffff" stroke="#c3ccd9" stroke-width="2.5"/><circle cx="0" cy="152" r="6" fill="#ffffff" stroke="#c3ccd9" stroke-width="2.5"/>
+<path d="M-118,150 Q0,168 118,150" fill="none" stroke="#c3ccd9" stroke-width="2.5"/>
+</g>
+<g transform="translate(880,168)">
+<path d="M-150,66 L150,66 Q158,66 154,52 Q120,-6 30,-22 L-96,-22 Q-140,-22 -150,30 Z" fill="#e8edf4" stroke="#c3ccd9" stroke-width="3"/>
+<rect x="-156" y="66" width="316" height="20" rx="8" fill="#c9a45c"/>
+<path d="M-92,-22 Q-92,-78 -30,-78 L70,-78 Q118,-78 124,-30" fill="none" stroke="#e8edf4" stroke-width="17" stroke-linecap="round"/>
+</g>
+<g fill="none" stroke="#bcd7f2" stroke-width="7" stroke-linecap="round" opacity="0.9">
+<path d="M760,60 q14,-22 0,-44"/><path d="M820,52 q14,-22 0,-44"/><path d="M880,60 q14,-22 0,-44"/>
+</g>
+<rect x="72" y="486" width="54" height="4" fill="#c9a45c"/>
+<text x="72" y="532" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="4" fill="#c9a45c">SHIRT CARE</text>
+<text x="72" y="560" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">How to Iron</text><text x="72" y="618" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">a Dress Shirt</text>
+<text x="72" y="742" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#8fa3bd">SHIRTSMEER · MEN'S STYLE GUIDES</text>
+</svg>

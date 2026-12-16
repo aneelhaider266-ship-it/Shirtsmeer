@@ -165,40 +165,40 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     alt: "Smart-casual men's shirt and trouser combination for a holiday gathering",
   },
   "ring-around-the-collar": {
-    url: "/forest-green-shirt-grey-trousers-outfit.webp",
-    alt: "Close-up of a dark green button-down shirt collar and placket",
+    url: "/images/articles/ring-around-the-collar.svg",
+    alt: "Illustration of a dress shirt collar with a highlighted ring-around-the-collar stain under a magnifier",
   },
   "yellow-underarm-stains": {
-    url: "/white-shirt-navy-pants-editorial.webp",
-    alt: "White dress shirt paired with navy tailored trousers",
+    url: "/images/articles/yellow-underarm-stains.svg",
+    alt: "Illustration of a white dress shirt with yellow underarm stains highlighted",
   },
   "how-to-wash-a-dress-shirt": {
-    url: "/white-shirt-olive-trousers-outfit.webp",
-    alt: "White shirt paired with olive green trousers",
+    url: "/images/articles/how-to-wash-a-dress-shirt.svg",
+    alt: "Illustration of a dress shirt surrounded by wash bubbles and water",
   },
   "coffee-stains-white-shirt": {
-    url: "/white-shirt-navy-pants-combination.webp",
-    alt: "White shirt paired with navy trousers",
+    url: "/images/articles/coffee-stains-white-shirt.svg",
+    alt: "Illustration of a white shirt with a coffee splash beside a cup of coffee",
   },
   "red-wine-stains-shirt": {
-    url: "/white-shirt-navy-pants-style.webp",
-    alt: "White shirt and navy trousers for a smart dinner outfit",
+    url: "/images/articles/red-wine-stains-shirt.svg",
+    alt: "Illustration of a white shirt with a red wine splash beside a wine glass",
   },
   "how-to-iron-a-dress-shirt": {
-    url: "/mens-shirt-fit-style-portrait.webp",
-    alt: "Well-fitted men's shirt across shoulders and torso",
+    url: "/images/articles/how-to-iron-a-dress-shirt.svg",
+    alt: "Illustration of a steam iron pressing a dress shirt",
   },
   "what-color-shirt-goes-with-blue-jeans": {
-    url: "/navy-chinos-blue-shirt.webp",
-    alt: "Blue shirt styled with navy chinos",
+    url: "/images/articles/what-color-shirt-goes-with-blue-jeans.svg",
+    alt: "Illustration of light, mid and dark wash blue jeans side by side",
   },
   "dress-pants-with-sneakers": {
-    url: "/smart-casual-shirt-trouser-look.webp",
-    alt: "Casual shirt styled with tailored trousers",
+    url: "/images/articles/dress-pants-with-sneakers.svg",
+    alt: "Illustration of tailored dress pant hems worn with white sneakers",
   },
   "what-color-pants-go-with-blue-shirt": {
-    url: "/navy-shirt-beige-chinos-editorial.webp",
-    alt: "Navy shirt paired with beige chinos",
+    url: "/images/articles/what-color-pants-go-with-blue-shirt.svg",
+    alt: "Illustration of a blue shirt above navy, khaki, grey, stone and olive trouser colour swatches",
   },
 };
 

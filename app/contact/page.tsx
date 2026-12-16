@@ -19,7 +19,11 @@ export default function ContactPage() {
       </h1>
       <p className="mb-8 max-w-2xl text-base leading-relaxed text-slate-600">
         Have a question about a tricky color pairing, an idea for a new guide, or feedback on something we
-        published? We would like to hear from you.
+        published? We would like to hear from you. Email us at{" "}
+        <a href="mailto:info@shirtsmeer.com" className={link}>
+          info@shirtsmeer.com
+        </a>{" "}
+        and we will get back to you.
       </p>
 
       <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-3">
