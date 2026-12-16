@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f2340"/><stop offset="1" stop-color="#1b3a66"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.72" cy="0.34" r="0.55">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<rect width="1200" height="800" fill="url(#glow)"/>
+<circle cx="1050" cy="90" r="210" fill="none" stroke="#9cc4ea" stroke-opacity="0.25" stroke-width="1.5"/>
+<circle cx="1050" cy="90" r="150" fill="none" stroke="#9cc4ea" stroke-opacity="0.18" stroke-width="1.5"/>
+<g transform="translate(640,262)">
+<path d="M-78,-168 L78,-168 L94,196 L30,196 L0,-30 L-30,196 L-94,196 Z" fill="#a9c3de" stroke="#e8c84a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="-78" y="-168" width="156" height="32" fill="#a9c3de" stroke="#e8c84a" stroke-width="3"/>
+<path d="M-78,-108 Q-40,-84 -18,-112 M78,-108 Q40,-84 18,-112" fill="none" stroke="#e8c84a" stroke-width="3"/>
+<line x1="-40" y1="-90" x2="-48" y2="188" stroke="#e8c84a" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="40" y1="-90" x2="48" y2="188" stroke="#e8c84a" stroke-width="2.5" stroke-dasharray="6 6"/>
+</g><g transform="translate(828,262)">
+<path d="M-78,-168 L78,-168 L94,196 L30,196 L0,-30 L-30,196 L-94,196 Z" fill="#4a719e" stroke="#e8c84a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="-78" y="-168" width="156" height="32" fill="#4a719e" stroke="#e8c84a" stroke-width="3"/>
+<path d="M-78,-108 Q-40,-84 -18,-112 M78,-108 Q40,-84 18,-112" fill="none" stroke="#e8c84a" stroke-width="3"/>
+<line x1="-40" y1="-90" x2="-48" y2="188" stroke="#e8c84a" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="40" y1="-90" x2="48" y2="188" stroke="#e8c84a" stroke-width="2.5" stroke-dasharray="6 6"/>
+</g><g transform="translate(1016,262)">
+<path d="M-78,-168 L78,-168 L94,196 L30,196 L0,-30 L-30,196 L-94,196 Z" fill="#223d5e" stroke="#c9a45c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="-78" y="-168" width="156" height="32" fill="#223d5e" stroke="#c9a45c" stroke-width="3"/>
+<path d="M-78,-108 Q-40,-84 -18,-112 M78,-108 Q40,-84 18,-112" fill="none" stroke="#c9a45c" stroke-width="3"/>
+<line x1="-40" y1="-90" x2="-48" y2="188" stroke="#c9a45c" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="40" y1="-90" x2="48" y2="188" stroke="#c9a45c" stroke-width="2.5" stroke-dasharray="6 6"/>
+</g>
+<text x="640" y="512" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" letter-spacing="3" fill="#8fa3bd">LIGHT</text>
+<text x="828" y="512" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" letter-spacing="3" fill="#8fa3bd">MID</text>
+<text x="1016" y="512" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" letter-spacing="3" fill="#8fa3bd">DARK</text>
+<rect x="72" y="486" width="54" height="4" fill="#9cc4ea"/>
+<text x="72" y="532" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="4" fill="#9cc4ea">COLOUR MATCHING</text>
+<text x="72" y="560" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">Shirts With</text><text x="72" y="618" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">Blue Jeans</text>
+<text x="72" y="742" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#8fa3bd">SHIRTSMEER · MEN'S STYLE GUIDES</text>
+</svg>
