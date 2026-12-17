@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Check, AlertTriangle, Sparkles, ExternalLink } from "lucide-react";
+import { trackEvent } from "@/components/EngagementCta";
 
 interface MatchRule {
   name: string;
@@ -196,7 +197,10 @@ export default function ColorMatcherTool() {
           return (
             <button
               key={key}
-              onClick={() => setSelectedKey(key)}
+              onClick={() => {
+                    setSelectedKey(key);
+                    trackEvent("color_matcher_use", { pants_colour: key });
+                  }}
               className={`flex items-center gap-2 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold transition-all ${
                 isSelected
                   ? "bg-slate-900 text-white shadow-md ring-2 ring-blue-600 ring-offset-2"

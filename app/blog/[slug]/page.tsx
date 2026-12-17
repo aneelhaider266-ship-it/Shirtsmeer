@@ -11,6 +11,7 @@ import ColorSwatch from "@/components/ColorSwatch";
 import FAQAccordion from "@/components/FAQAccordion";
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQPageJsonLd } from "@/components/JsonLd";
 import { Calendar, Clock, ChevronRight } from "lucide-react";
+import { ColourMatcherCta, NextGuideCard } from "@/components/EngagementCta";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -382,24 +383,30 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
       )}
 
+      {/* MDX articles don't render PostBody, so the Colour Matcher prompt goes here */}
+      {post.content && !post.contentData && (
+        <ColourMatcherCta slug={slug} placement="article_end" />
+      )}
+
       {/* Related Posts */}
       {relatedPosts.length > 0 && (
-        <aside className="mt-14 p-6 bg-slate-50 rounded-xl border border-slate-200">
-          <h2 className="text-xl font-bold text-slate-900 mb-3">
-            Explore Companion Trouser Styling Guides
+        <aside className="mt-14">
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900">
+            Keep reading
           </h2>
-          <p className="text-sm text-slate-600 mb-4">
-            Master the complete menswear color rotation with our companion styling matrices:
+          <p className="mt-1 text-sm text-slate-600">
+            Companion guides readers open next:
           </p>
-          <ul className="space-y-2 list-disc list-inside text-sm text-blue-600">
-            {relatedPosts.map((related: any) => (
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {relatedPosts.slice(0, 6).map((related: any) => (
               <li key={related.slug}>
-                <Link
+                <NextGuideCard
                   href={related.href || `/blog/${related.slug}`}
-                  className="font-medium hover:underline hover:text-blue-800 transition-colors"
-                >
-                  {related.title}
-                </Link>
+                  title={related.title}
+                  description={related.metaDescription || related.description}
+                  readTime={related.readTime}
+                  sourceSlug={slug}
+                />
               </li>
             ))}
           </ul>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import QuickAnswerBox from "@/components/QuickAnswerBox";
 import FAQAccordion from "@/components/FAQAccordion";
 import ColorSwatch from "@/components/ColorSwatch";
+import { ColourMatcherCta } from "@/components/EngagementCta";
 
 // Render Markdown-style links in JSON content. Internal paths stay on-site;
 // external destinations open separately.
@@ -368,6 +369,9 @@ export default function PostBody({
           </div>
         </div>
       )}
+
+      {/* Colour Matcher prompt: after intro/swatches, before the deep sections */}
+      <ColourMatcherCta slug={post?.slug} placement="article_intro" />
 
       {/* 4. Article Sections */}
       {sections.map((section: any, idx: number) => (
