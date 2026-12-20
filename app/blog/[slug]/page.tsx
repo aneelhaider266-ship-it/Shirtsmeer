@@ -200,6 +200,10 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     url: "/images/articles/what-color-pants-go-with-blue-shirt.svg",
     alt: "Illustration of a blue shirt above navy, khaki, grey, stone and olive trouser colour swatches",
   },
+  "grey-pants-brown-shoes": {
+    url: "/images/articles/grey-pants-brown-shoes.svg",
+    alt: "Illustration of grey trousers with a brown belt and brown shoes above grey and brown colour swatches",
+  },
 };
 
 export async function generateStaticParams() {

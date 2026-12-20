@@ -44,6 +44,7 @@ const SLUG_TO_JSON: Record<string, string> = {
   "what-color-shirt-goes-with-blue-jeans": "what-color-shirt-goes-with-blue-jeans.json",
   "dress-pants-with-sneakers": "dress-pants-with-sneakers.json",
   "what-color-pants-go-with-blue-shirt": "what-color-pants-go-with-blue-shirt.json",
+  "grey-pants-brown-shoes": "grey-pants-brown-shoes.json",
 };
 
 
@@ -127,7 +128,8 @@ export const POSTS: PostMeta[] = [
     "what-color-shirt-goes-with-brown-pants",
     "what-color-shirt-goes-with-khaki-pants",
     "what-color-pants-go-with-grey-shirt",
-    "poplin-vs-twill-vs-oxford-shirt-fabrics"
+    "poplin-vs-twill-vs-oxford-shirt-fabrics",
+    "grey-pants-brown-shoes"
   ],
 },
   {
@@ -448,7 +450,8 @@ export const POSTS: PostMeta[] = [
       "what-color-shirt-goes-with-grey-pants",
       "what-color-shirt-goes-with-khaki-pants",
       "interview-outfit-guide",
-      "how-a-dress-shirt-should-fit-guide"
+      "how-a-dress-shirt-should-fit-guide",
+      "grey-pants-brown-shoes"
     ],
   },
   {
@@ -777,7 +780,7 @@ export const POSTS: PostMeta[] = [
     readTime: "8 min read",
     image: "/images/articles/dress-pants-with-sneakers.svg",
     imageAlt: "Illustration of tailored dress pant hems worn with white sneakers",
-    related: ["dress-pants-with-boots", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-grey-pants", "best-chinos-and-shirt-combinations-for-men", "color-matcher"],
+    related: ["dress-pants-with-boots", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-grey-pants", "best-chinos-and-shirt-combinations-for-men", "color-matcher", "grey-pants-brown-shoes"],
   },
   {
     slug: "what-color-pants-go-with-blue-shirt",
@@ -796,6 +799,24 @@ export const POSTS: PostMeta[] = [
     image: "/images/articles/what-color-pants-go-with-blue-shirt.svg",
     imageAlt: "Illustration of a blue shirt above navy, khaki, grey, stone and olive trouser colour swatches",
     related: ["what-color-shirt-goes-with-blue-jeans", "what-color-shirt-goes-with-navy-pants", "what-color-pants-go-with-grey-shirt", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-grey-pants", "color-matcher"],
+  },
+  {
+    slug: "grey-pants-brown-shoes",
+    title: "Grey Pants With Brown Shoes: What Color Shoes to Wear",
+    metaTitle: "Grey Pants and Brown Shoes: What Color Shoes to Wear?",
+    metaDescription: "Brown shoes work with grey pants — tan with light grey, cognac with mid-grey, dark brown with charcoal. Belt, formality and what to avoid, explained.",
+    description: "Do brown shoes go with grey pants? Yes — match the brown to the grey shade: tan for light grey, cognac for mid-grey, dark brown for charcoal, plus belt and formality rules.",
+    excerpt: "Tan with light grey, cognac with mid-grey, dark brown with charcoal — which brown shoes to wear with grey pants, belt rules, and brown vs black.",
+    leadExcerpt: "Tan with light grey, cognac with mid-grey, dark brown with charcoal — which brown shoes to wear with grey pants, belt rules, and brown vs black.",
+    shortLabel: "Grey Pants & Brown Shoes",
+    primaryKeyword: "grey pants brown shoes",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    date: "2026-12-21",
+    readTime: "7 min read",
+    image: "/images/articles/grey-pants-brown-shoes.svg",
+    imageAlt: "Illustration of grey trousers with a brown belt and brown shoes above grey and brown colour swatches",
+    related: ["what-color-shirt-goes-with-grey-pants", "what-color-shirt-goes-with-brown-pants", "dress-pants-with-boots", "dress-pants-with-sneakers", "what-color-pants-go-with-blue-shirt", "color-matcher"],
   },
 ];
 
