@@ -212,6 +212,10 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     url: "/images/articles/what-color-shirt-goes-with-white-pants.svg",
     alt: "Illustration of white trousers with a tan belt and tan shoes above white, grey, brown, navy, black and light blue colour swatches",
   },
+  "how-to-get-rid-of-sweat-stains-on-dress-shirts": {
+    url: "/images/articles/how-to-get-rid-of-sweat-stains-on-dress-shirts.svg",
+    alt: "Illustration of a white dress shirt with pale blue underarm marks above white, light blue, grey, pink, navy and black colour swatches",
+  },
 };
 
 export async function generateStaticParams() {

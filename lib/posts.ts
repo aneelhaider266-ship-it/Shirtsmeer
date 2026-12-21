@@ -47,6 +47,7 @@ const SLUG_TO_JSON: Record<string, string> = {
   "grey-pants-brown-shoes": "grey-pants-brown-shoes.json",
   "black-pants-brown-shoes": "black-pants-brown-shoes.json",
   "what-color-shirt-goes-with-white-pants": "what-color-shirt-goes-with-white-pants.json",
+  "how-to-get-rid-of-sweat-stains-on-dress-shirts": "how-to-get-rid-of-sweat-stains-on-dress-shirts.json",
 };
 
 
@@ -662,7 +663,7 @@ export const POSTS: PostMeta[] = [
     readTime: "5 min read",
     image: "/images/articles/ring-around-the-collar.svg",
     imageAlt: "Illustration of a dress shirt collar with a highlighted ring-around-the-collar stain under a magnifier",
-    related: ["yellow-underarm-stains", "how-to-wash-a-dress-shirt", "mens-shirt-collar-types-guide", "best-white-dress-shirts-for-men"],
+    related: ["yellow-underarm-stains", "how-to-wash-a-dress-shirt", "mens-shirt-collar-types-guide", "best-white-dress-shirts-for-men", "how-to-get-rid-of-sweat-stains-on-dress-shirts"],
   },
   {
     slug: "yellow-underarm-stains",
@@ -680,7 +681,7 @@ export const POSTS: PostMeta[] = [
     readTime: "5 min read",
     image: "/images/articles/yellow-underarm-stains.svg",
     imageAlt: "Illustration of a white dress shirt with yellow underarm stains highlighted",
-    related: ["ring-around-the-collar", "how-to-wash-a-dress-shirt", "best-white-dress-shirts-for-men", "white-button-down-shirts-for-men"],
+    related: ["ring-around-the-collar", "how-to-wash-a-dress-shirt", "best-white-dress-shirts-for-men", "white-button-down-shirts-for-men", "how-to-get-rid-of-sweat-stains-on-dress-shirts"],
   },
   {
     slug: "how-to-wash-a-dress-shirt",
@@ -698,7 +699,7 @@ export const POSTS: PostMeta[] = [
     readTime: "6 min read",
     image: "/images/articles/how-to-wash-a-dress-shirt.svg",
     imageAlt: "Illustration of a dress shirt surrounded by wash bubbles and water",
-    related: ["how-to-iron-a-dress-shirt", "ring-around-the-collar", "yellow-underarm-stains", "poplin-vs-twill-vs-oxford-shirt-fabrics"],
+    related: ["how-to-iron-a-dress-shirt", "ring-around-the-collar", "yellow-underarm-stains", "poplin-vs-twill-vs-oxford-shirt-fabrics", "how-to-get-rid-of-sweat-stains-on-dress-shirts"],
   },
   {
     slug: "coffee-stains-white-shirt",
@@ -752,7 +753,7 @@ export const POSTS: PostMeta[] = [
     readTime: "5 min read",
     image: "/images/articles/how-to-iron-a-dress-shirt.svg",
     imageAlt: "Illustration of a steam iron pressing a dress shirt",
-    related: ["how-to-wash-a-dress-shirt", "how-a-dress-shirt-should-fit-guide", "poplin-vs-twill-vs-oxford-shirt-fabrics", "mens-shirt-collar-types-guide"],
+    related: ["how-to-wash-a-dress-shirt", "how-a-dress-shirt-should-fit-guide", "poplin-vs-twill-vs-oxford-shirt-fabrics", "mens-shirt-collar-types-guide", "how-to-get-rid-of-sweat-stains-on-dress-shirts"],
   },
   {
     slug: "what-color-shirt-goes-with-blue-jeans",
@@ -861,6 +862,24 @@ export const POSTS: PostMeta[] = [
     image: "/images/articles/what-color-shirt-goes-with-white-pants.svg",
     imageAlt: "Illustration of white trousers with a tan belt and tan shoes above white, grey, brown, navy, black and light blue colour swatches",
     related: ["what-color-pants-go-with-grey-shirt", "what-color-shirt-goes-with-brown-pants", "what-color-shirt-goes-with-navy-pants", "linen-pants-men-outfit", "best-chinos-and-shirt-combinations-for-men", "color-matcher"],
+  },
+  {
+    slug: "how-to-get-rid-of-sweat-stains-on-dress-shirts",
+    title: "How to Get Rid of Sweat Stains on Dress Shirts",
+    metaTitle: "How to Get Rid of Sweat Stains on Dress Shirts",
+    metaDescription: "Get rid of fresh sweat stains on dress shirts the same day: cool rinse, pre-treat, wash and air-dry — by colour and fabric, plus prevention that works.",
+    description: "How to get rid of sweat stains on dress shirts: treat fresh marks the same day with a cool rinse and pre-treatment, by colour and fabric, plus prevention.",
+    excerpt: "Fresh sweat stains come out easily if you treat them the same day — cool rinse, pre-treat, wash, air-dry. By colour and fabric, plus how to prevent them.",
+    leadExcerpt: "Fresh sweat stains come out easily if you treat them the same day — cool rinse, pre-treat, wash, air-dry. By colour and fabric, plus how to prevent them.",
+    shortLabel: "Sweat Stains on Dress Shirts",
+    primaryKeyword: "how to get rid of sweat stains on dress shirts",
+    publishedDate: "2026-12-22",
+    updatedDate: "2026-12-22",
+    date: "2026-12-22",
+    readTime: "7 min read",
+    image: "/images/articles/how-to-get-rid-of-sweat-stains-on-dress-shirts.svg",
+    imageAlt: "Illustration of a white dress shirt with pale blue underarm marks above white, light blue, grey, pink, navy and black colour swatches",
+    related: ["yellow-underarm-stains", "how-to-wash-a-dress-shirt", "ring-around-the-collar", "how-to-iron-a-dress-shirt", "coffee-stains-white-shirt", "best-white-dress-shirts-for-men"],
   },
 ];
 
