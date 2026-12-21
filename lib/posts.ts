@@ -46,6 +46,7 @@ const SLUG_TO_JSON: Record<string, string> = {
   "what-color-pants-go-with-blue-shirt": "what-color-pants-go-with-blue-shirt.json",
   "grey-pants-brown-shoes": "grey-pants-brown-shoes.json",
   "black-pants-brown-shoes": "black-pants-brown-shoes.json",
+  "what-color-shirt-goes-with-white-pants": "what-color-shirt-goes-with-white-pants.json",
 };
 
 
@@ -155,7 +156,8 @@ export const POSTS: PostMeta[] = [
     "what-color-shirt-goes-with-olive-green-pants",
     "what-color-shirt-goes-with-grey-pants",
     "what-color-shirt-goes-with-black-pants",
-    "color-matcher"
+    "color-matcher",
+    "what-color-shirt-goes-with-white-pants"
   ],
 },
   {
@@ -478,7 +480,8 @@ export const POSTS: PostMeta[] = [
       "what-color-shirt-goes-with-olive-green-pants",
       "what-color-shirt-goes-with-navy-pants",
       "poplin-vs-twill-vs-oxford-shirt-fabrics",
-      "how-to-style-cuban-camp-collar-shirts"
+      "how-to-style-cuban-camp-collar-shirts",
+      "what-color-shirt-goes-with-white-pants"
     ],
   },
 
@@ -503,7 +506,8 @@ export const POSTS: PostMeta[] = [
       "what-color-shirt-goes-with-olive-green-pants",
       "what-color-shirt-goes-with-navy-pants",
       "poplin-vs-twill-vs-oxford-shirt-fabrics",
-      "dress-pants-with-boots"
+      "dress-pants-with-boots",
+      "what-color-shirt-goes-with-white-pants"
     ],
   },
   {
@@ -528,7 +532,8 @@ export const POSTS: PostMeta[] = [
       "what-color-shirt-goes-with-black-pants",
       "what-color-shirt-goes-with-khaki-pants",
       "what-color-shirt-goes-with-navy-pants",
-      "dress-pants-with-boots"
+      "dress-pants-with-boots",
+      "what-color-shirt-goes-with-white-pants"
     ],
   },
 
@@ -838,6 +843,24 @@ export const POSTS: PostMeta[] = [
     image: "/images/articles/black-pants-brown-shoes.svg",
     imageAlt: "Illustration of black trousers with a brown belt and brown shoes above black and brown colour swatches",
     related: ["what-color-shirt-goes-with-black-pants", "grey-pants-brown-shoes", "dress-pants-with-boots", "dress-pants-with-sneakers", "what-color-shirt-goes-with-brown-pants", "color-matcher"],
+  },
+  {
+    slug: "what-color-shirt-goes-with-white-pants",
+    title: "What Color Shirt Goes With White Pants?",
+    metaTitle: "What Color Shirt Goes With White Pants?",
+    metaDescription: "Grey, brown, navy, black and light blue shirts all work with white pants. Shade-by-shade pairings, shoes, belts and white-on-white rules, explained.",
+    description: "What color shirt goes with white pants? Grey is easiest, navy smartest, brown warmest, light blue the summer classic — plus shoes, belts and white-on-white rules.",
+    excerpt: "Grey is easiest, navy smartest, brown warmest, light blue the summer classic — shirt colours for white pants, plus shoes, belts and what to avoid.",
+    leadExcerpt: "Grey is easiest, navy smartest, brown warmest, light blue the summer classic — shirt colours for white pants, plus shoes, belts and what to avoid.",
+    shortLabel: "White Pants Shirt Guide",
+    primaryKeyword: "what color shirt goes with white pants",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    date: "2026-12-21",
+    readTime: "7 min read",
+    image: "/images/articles/what-color-shirt-goes-with-white-pants.svg",
+    imageAlt: "Illustration of white trousers with a tan belt and tan shoes above white, grey, brown, navy, black and light blue colour swatches",
+    related: ["what-color-pants-go-with-grey-shirt", "what-color-shirt-goes-with-brown-pants", "what-color-shirt-goes-with-navy-pants", "linen-pants-men-outfit", "best-chinos-and-shirt-combinations-for-men", "color-matcher"],
   },
 ];
 
