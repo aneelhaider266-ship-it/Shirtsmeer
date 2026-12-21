@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f2340"/><stop offset="1" stop-color="#1b3a66"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.72" cy="0.34" r="0.55">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<rect width="1200" height="800" fill="url(#glow)"/>
+<circle cx="1050" cy="90" r="210" fill="none" stroke="#9cc4ea" stroke-opacity="0.25" stroke-width="1.5"/>
+<circle cx="1050" cy="90" r="150" fill="none" stroke="#9cc4ea" stroke-opacity="0.18" stroke-width="1.5"/>
+<g transform="translate(828,205)">
+<path d="M-118,-168 L118,-168 L96,150 L34,150 L0,-40 L-34,150 L-96,150 Z" fill="#1a1a1c" stroke="#45454a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="-118" y="-168" width="236" height="34" fill="#232327" stroke="#45454a" stroke-width="3"/>
+<rect x="-118" y="-134" width="236" height="14" fill="#9a5b33"/>
+<rect x="-22" y="-134" width="44" height="14" fill="none" stroke="#c9a86a" stroke-width="4"/>
+<line x1="-65" y1="-110" x2="-58" y2="138" stroke="#45454a" stroke-width="2.5"/>
+<line x1="65" y1="-110" x2="58" y2="138" stroke="#45454a" stroke-width="2.5"/>
+<path d="M-96,150 L-30,150 L-18,178 Q-16,192 -34,192 L-118,192 Q-132,192 -128,178 L-112,158 Z" fill="#9a5b33" stroke="#6e3f20" stroke-width="3" stroke-linejoin="round"/>
+<path d="M30,150 L96,150 L112,158 L128,178 Q132,192 118,192 L34,192 Q16,192 18,178 Z" fill="#9a5b33" stroke="#6e3f20" stroke-width="3" stroke-linejoin="round"/>
+<line x1="-128" y1="192" x2="-20" y2="192" stroke="#4a2c14" stroke-width="5"/>
+<line x1="20" y1="192" x2="128" y2="192" stroke="#4a2c14" stroke-width="5"/>
+</g>
+<g transform="translate(548,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#1a1a1c" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">BLACK</text></g>
+<g transform="translate(660,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#4a2c17" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">DARK BROWN</text></g>
+<g transform="translate(772,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#6b3a1f" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">CHOCOLATE</text></g>
+<g transform="translate(884,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#9a5b33" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">COGNAC</text></g>
+<g transform="translate(996,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#c19a6b" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">TAN</text></g>
+<g transform="translate(1108,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#7a2e2e" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">BURGUNDY</text></g>
+<rect x="72" y="486" width="54" height="4" fill="#9cc4ea"/>
+<text x="72" y="518" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="4" fill="#9cc4ea">COLOUR MATCHING</text>
+<text x="72" y="582" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">Black Pants,</text>
+<text x="72" y="640" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">Brown Shoes</text>
+<text x="72" y="742" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#8fa3bd">SHIRTSMEER · MEN'S STYLE GUIDES</text>
+</svg>
