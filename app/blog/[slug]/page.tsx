@@ -182,7 +182,7 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
   },
   "red-wine-stains-shirt": {
     url: "/images/articles/red-wine-stains-shirt.svg",
-    alt: "Illustration of a white shirt with a red wine splash beside a wine glass",
+    alt: "Illustration of a white shirt with a red splash stain",
   },
   "how-to-iron-a-dress-shirt": {
     url: "/images/articles/how-to-iron-a-dress-shirt.svg",

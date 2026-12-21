@@ -137,7 +137,7 @@ const COLOR_DATABASE: Record<string, MatchRule> = {
     avoidColor: {
       name: "Bright Saturated Red",
       hex: "#DC2626",
-      reason: "Harsh red and green pairing unintentionally creates a holiday costume aesthetic.",
+      reason: "Harsh red and green pairing unintentionally creates a costume-like red-and-green aesthetic.",
     },
     shoeRule: "Dark brown leather brogues, tobacco suede boots, or minimalist low-top white sneakers.",
     beltRule: "Dark brown leather belt with matte silver hardware.",
