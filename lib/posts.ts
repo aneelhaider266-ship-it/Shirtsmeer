@@ -45,6 +45,7 @@ const SLUG_TO_JSON: Record<string, string> = {
   "dress-pants-with-sneakers": "dress-pants-with-sneakers.json",
   "what-color-pants-go-with-blue-shirt": "what-color-pants-go-with-blue-shirt.json",
   "grey-pants-brown-shoes": "grey-pants-brown-shoes.json",
+  "black-pants-brown-shoes": "black-pants-brown-shoes.json",
 };
 
 
@@ -425,7 +426,8 @@ export const POSTS: PostMeta[] = [
     "what-color-shirt-goes-with-grey-pants",
     "what-color-shirt-goes-with-navy-pants",
     "what-color-pants-go-with-grey-shirt",
-    "interview-outfit-guide"
+    "interview-outfit-guide",
+    "black-pants-brown-shoes"
   ]
 },
 
@@ -451,7 +453,8 @@ export const POSTS: PostMeta[] = [
       "what-color-shirt-goes-with-khaki-pants",
       "interview-outfit-guide",
       "how-a-dress-shirt-should-fit-guide",
-      "grey-pants-brown-shoes"
+      "grey-pants-brown-shoes",
+      "black-pants-brown-shoes"
     ],
   },
   {
@@ -780,7 +783,7 @@ export const POSTS: PostMeta[] = [
     readTime: "8 min read",
     image: "/images/articles/dress-pants-with-sneakers.svg",
     imageAlt: "Illustration of tailored dress pant hems worn with white sneakers",
-    related: ["dress-pants-with-boots", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-grey-pants", "best-chinos-and-shirt-combinations-for-men", "color-matcher", "grey-pants-brown-shoes"],
+    related: ["dress-pants-with-boots", "what-color-shirt-goes-with-khaki-pants", "what-color-shirt-goes-with-grey-pants", "best-chinos-and-shirt-combinations-for-men", "color-matcher", "grey-pants-brown-shoes", "black-pants-brown-shoes"],
   },
   {
     slug: "what-color-pants-go-with-blue-shirt",
@@ -816,7 +819,25 @@ export const POSTS: PostMeta[] = [
     readTime: "7 min read",
     image: "/images/articles/grey-pants-brown-shoes.svg",
     imageAlt: "Illustration of grey trousers with a brown belt and brown shoes above grey and brown colour swatches",
-    related: ["what-color-shirt-goes-with-grey-pants", "what-color-shirt-goes-with-brown-pants", "dress-pants-with-boots", "dress-pants-with-sneakers", "what-color-pants-go-with-blue-shirt", "color-matcher"],
+    related: ["what-color-shirt-goes-with-grey-pants", "what-color-shirt-goes-with-brown-pants", "dress-pants-with-boots", "dress-pants-with-sneakers", "what-color-pants-go-with-blue-shirt", "color-matcher", "black-pants-brown-shoes"],
+  },
+  {
+    slug: "black-pants-brown-shoes",
+    title: "Black Pants With Brown Shoes: Can You Wear Them?",
+    metaTitle: "Can You Wear Brown Shoes With Black Pants?",
+    metaDescription: "Yes, you can wear brown shoes with black pants — dark brown is safest, tan is casual contrast. Belt, formality and when black shoes win, explained.",
+    description: "Can you wear brown shoes with black pants? Yes — dark brown for tailored trousers, cognac for business casual, tan for chinos and jeans, plus the brown-belt rule.",
+    excerpt: "Dark brown is safest, cognac adds warmth, tan is casual contrast — which brown shoes to wear with black pants, belt rules, and when black shoes win.",
+    leadExcerpt: "Dark brown is safest, cognac adds warmth, tan is casual contrast — which brown shoes to wear with black pants, belt rules, and when black shoes win.",
+    shortLabel: "Black Pants & Brown Shoes",
+    primaryKeyword: "black pants brown shoes",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    date: "2026-12-21",
+    readTime: "7 min read",
+    image: "/images/articles/black-pants-brown-shoes.svg",
+    imageAlt: "Illustration of black trousers with a brown belt and brown shoes above black and brown colour swatches",
+    related: ["what-color-shirt-goes-with-black-pants", "grey-pants-brown-shoes", "dress-pants-with-boots", "dress-pants-with-sneakers", "what-color-shirt-goes-with-brown-pants", "color-matcher"],
   },
 ];
 

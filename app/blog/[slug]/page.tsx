@@ -204,6 +204,10 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
     url: "/images/articles/grey-pants-brown-shoes.svg",
     alt: "Illustration of grey trousers with a brown belt and brown shoes above grey and brown colour swatches",
   },
+  "black-pants-brown-shoes": {
+    url: "/images/articles/black-pants-brown-shoes.svg",
+    alt: "Illustration of black trousers with a brown belt and brown shoes above black and brown colour swatches",
+  },
 };
 
 export async function generateStaticParams() {
