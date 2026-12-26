@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f2340"/><stop offset="1" stop-color="#1b3a66"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.72" cy="0.34" r="0.55">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<rect width="1200" height="800" fill="url(#glow)"/>
+<circle cx="1050" cy="90" r="210" fill="none" stroke="#9cc4ea" stroke-opacity="0.25" stroke-width="1.5"/>
+<circle cx="1050" cy="90" r="150" fill="none" stroke="#9cc4ea" stroke-opacity="0.18" stroke-width="1.5"/>
+<g transform="translate(760,215)">
+<path d="M-46,-150 L46,-150 L114,-118 L159,-34 L105,-7 L93,-46 L93,159 L-93,159 L-93,-46 L-105,-7 L-159,-34 L-114,-118 Z" fill="#f7f5f0" stroke="#c9c2b4" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-46,-150 L0,-96 L46,-150 L30,-150 L0,-114 L-30,-150 Z" fill="#efece4" stroke="#c9c2b4" stroke-width="3" stroke-linejoin="round"/>
+<line x1="0" y1="-96" x2="0" y2="159" stroke="#d8d2c4" stroke-width="2.5"/>
+<circle cx="0" cy="-68" r="4.5" fill="#b9c4d4"/><circle cx="0" cy="-32" r="4.5" fill="#b9c4d4"/><circle cx="0" cy="4" r="4.5" fill="#b9c4d4"/><circle cx="0" cy="40" r="4.5" fill="#b9c4d4"/><circle cx="0" cy="76" r="4.5" fill="#b9c4d4"/><circle cx="0" cy="112" r="4.5" fill="#b9c4d4"/>
+<rect x="-70" y="16" width="46" height="52" rx="4" fill="none" stroke="#d8d2c4" stroke-width="2.5"/>
+<line x1="-93" y1="143" x2="93" y2="143" stroke="#d8d2c4" stroke-width="2.5"/>
+</g>
+<g transform="translate(1015,300) scale(0.62)">
+<path d="M-46,-150 L46,-150 L114,-118 L159,-34 L105,-7 L93,-46 L93,159 L-93,159 L-93,-46 L-105,-7 L-159,-34 L-114,-118 Z" fill="#a9c6de" stroke="#7fa3c4" stroke-width="4" stroke-linejoin="round"/>
+<path d="M-46,-150 L0,-96 L46,-150 L30,-150 L0,-114 L-30,-150 Z" fill="#93b4d2" stroke="#7fa3c4" stroke-width="4" stroke-linejoin="round"/>
+<line x1="0" y1="-96" x2="0" y2="159" stroke="#7fa3c4" stroke-width="3.5"/>
+<circle cx="0" cy="-68" r="5" fill="#5b7d9e"/><circle cx="0" cy="-20" r="5" fill="#5b7d9e"/><circle cx="0" cy="28" r="5" fill="#5b7d9e"/><circle cx="0" cy="76" r="5" fill="#5b7d9e"/><circle cx="0" cy="124" r="5" fill="#5b7d9e"/>
+</g>
+<g stroke="#9cc4ea" stroke-width="5" stroke-linecap="round" fill="none">
+<path d="M918,150 L962,178"/><path d="M962,178 L940,176 M962,178 L958,156"/>
+<path d="M918,392 L962,364"/><path d="M962,364 L940,366 M962,364 L958,386"/>
+</g>
+<g transform="translate(548,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#2e5f8a" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1" fill="#8fa3bd">POLYESTER</text></g><g transform="translate(660,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#a9c6de" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1" fill="#8fa3bd">POLY-COTTON</text></g><g transform="translate(772,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#f7f5f0" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">COTTON</text></g><g transform="translate(884,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#7a8b6f" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">POLO</text></g><g transform="translate(996,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#c9b18c" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">LINEN</text></g><g transform="translate(1108,452)"><rect x="-46" y="-30" width="92" height="60" rx="10" fill="#8a9199" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/><text y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8fa3bd">STRETCH</text></g>
+<rect x="72" y="486" width="54" height="4" fill="#9cc4ea"/>
+<text x="72" y="518" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="4" fill="#9cc4ea">SHIRT CARE</text>
+<text x="72" y="582" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">Will Your Shirt</text>
+<text x="72" y="640" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">Shrink in the Wash?</text>
+<text x="72" y="742" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#8fa3bd">SHIRTSMEER · MEN'S STYLE GUIDES</text>
+</svg>
