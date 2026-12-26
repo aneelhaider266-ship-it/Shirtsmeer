@@ -216,6 +216,9 @@ const ARTICLE_IMAGES: Record<string, { url: string; alt: string }> = {
   "how-to-get-rid-of-sweat-stains-on-dress-shirts": {
     url: "/images/articles/how-to-get-rid-of-sweat-stains-on-dress-shirts.svg",
     alt: "Illustration of a white dress shirt with pale blue underarm marks above white, light blue, grey, pink, navy and black colour swatches",
+  },  "do-polyester-shirts-shrink": {
+    url: "/images/articles/do-polyester-shirts-shrink.svg",
+    alt: "Illustration of a large white shirt beside a smaller light blue shirt with arrows showing shrinkage, above polyester, poly-cotton, cotton, polo, linen and stretch fabric swatches",
   },
 };
 

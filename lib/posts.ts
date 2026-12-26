@@ -48,6 +48,7 @@ const SLUG_TO_JSON: Record<string, string> = {
   "black-pants-brown-shoes": "black-pants-brown-shoes.json",
   "what-color-shirt-goes-with-white-pants": "what-color-shirt-goes-with-white-pants.json",
   "how-to-get-rid-of-sweat-stains-on-dress-shirts": "how-to-get-rid-of-sweat-stains-on-dress-shirts.json",
+  "do-polyester-shirts-shrink": "do-polyester-shirts-shrink.json",
 };
 
 
@@ -880,6 +881,24 @@ export const POSTS: PostMeta[] = [
     image: "/images/articles/how-to-get-rid-of-sweat-stains-on-dress-shirts.svg",
     imageAlt: "Illustration of a white dress shirt with pale blue underarm marks above white, light blue, grey, pink, navy and black colour swatches",
     related: ["yellow-underarm-stains", "how-to-wash-a-dress-shirt", "ring-around-the-collar", "how-to-iron-a-dress-shirt", "coffee-stains-white-shirt", "best-white-dress-shirts-for-men"],
+  },
+  {
+    slug: "do-polyester-shirts-shrink",
+    title: "Do Polyester Shirts Shrink? Cotton, Polos and Blends Explained",
+    metaTitle: "Do Polyester Shirts Shrink? Cotton & Polo Guide",
+    metaDescription: "Do polyester shirts shrink? Barely in a normal wash. Cotton, polos and blends explained — how much each shrinks, safe wash settings and rescue tips.",
+    description: "Do polyester shirts shrink? Barely in a normal wash — heat is the risk. How much cotton, polo shirts and poly-cotton blends shrink, and how to prevent it.",
+    excerpt: "Polyester barely shrinks in a normal wash; cotton shrinks in the first wash, mostly in length. Blends, polos, safe settings and rescue tips explained.",
+    leadExcerpt: "Polyester barely shrinks in a normal wash; cotton shrinks in the first wash, mostly in length. Blends, polos, safe settings and rescue tips explained.",
+    shortLabel: "Do Shirts Shrink?",
+    primaryKeyword: "do polyester shirts shrink",
+    publishedDate: "2026-12-26",
+    updatedDate: "2026-12-26",
+    date: "2026-12-26",
+    readTime: "7 min read",
+    image: "/images/articles/do-polyester-shirts-shrink.svg",
+    imageAlt: "Illustration of a large white shirt beside a smaller light blue shirt with arrows showing shrinkage, above polyester, poly-cotton, cotton, polo, linen and stretch fabric swatches",
+    related: ["how-to-wash-a-dress-shirt", "how-to-iron-a-dress-shirt", "how-a-dress-shirt-should-fit-guide", "poplin-vs-twill-vs-oxford-shirt-fabrics", "how-to-get-rid-of-sweat-stains-on-dress-shirts", "shirt-size-calculator"],
   },
 ];
 
