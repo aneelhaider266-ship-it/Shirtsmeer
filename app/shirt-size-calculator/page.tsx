@@ -5,7 +5,7 @@ import FAQAccordion, { FAQItem } from "@/components/FAQAccordion";
 import { BreadcrumbJsonLd, FAQPageJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Shirt Size Calculator: Find Your Dress Shirt Size (US & EU)",
+  title: "Shirt Size Calculator: Dress Shirt US & EU",
   description:
     "Find your dress shirt size from neck, sleeve and chest measurements. Switch between inches and centimetres and see your US and EU sizes instantly.",
   alternates: {

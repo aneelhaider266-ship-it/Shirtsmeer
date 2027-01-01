@@ -115,7 +115,7 @@ export const POSTS: PostMeta[] = [
   slug: "what-color-shirt-goes-with-grey-pants",
   title: "What Color Shirt Goes with Grey Pants? Best Colors & Outfits",
   metaTitle: "What Color Shirt Goes with Grey Pants?",
-  metaDescription: "What shirt goes with grey trousers? White, light blue, navy and black are the best colours for grey pants — see 7 shirt colours for light grey vs charcoal, plus shoes.",
+  metaDescription: "What shirt goes with grey trousers? White, light blue, navy and black are the best colours for grey pants — see 7 colours for light grey vs charcoal.",
   description: "Compare the best shirt colors for grey pants, including white, light blue, navy, black, pink and lavender, with outfit ideas for work and weekends.",
   excerpt: "Find shirt colors that work with light grey, medium grey and charcoal pants, with practical outfit ideas for work, evenings and weekends.",
   leadExcerpt: "Find shirt colors that work with light grey, medium grey and charcoal pants, with practical outfit ideas for work, evenings and weekends.",
@@ -139,7 +139,7 @@ export const POSTS: PostMeta[] = [
   {
   slug: "what-color-shirt-goes-with-brown-pants",
   title: "What Color Shirt Goes with Brown Pants? 8 Best Matches",
-  metaTitle: "What Color Shirt Goes with Brown Pants? 8 Colors",
+  metaTitle: "What Shirt Goes with Brown Pants? 8 Colors",
   metaDescription: "White, cream and light blue work with every shade of brown pants. See all 8 colours by light, medium and dark brown, plus shoes and outfits.",
   description: "Find the best shirt colors for brown pants, including tan, medium and dark chocolate shades. Compare casual and dress-shirt combinations for men.",
   excerpt: "Compare eight shirt colors for light, medium and dark brown pants, with practical outfit combinations for work, weekends and evenings.",
@@ -183,7 +183,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "what-color-shirt-goes-with-khaki-pants",
     title: "What Color Shirt Goes with Khaki Pants? Men's Guide",
-    metaTitle: "Best Shirt Colors for Khakis & Khaki Pants: Men's Guide",
+    metaTitle: "Best Shirt Colors for Khaki Pants & Khakis",
     metaDescription: "What shirt goes with khakis? Navy, white and light blue are the most reliable shirts for khaki pants — see office and casual matches with shade tips.",
     description: "Find shirt colors for khaki pants, including office dress shirts, casual button-downs, and tips for distinguishing khaki, tan and beige.",
     excerpt: "Choose the right shirt for khaki pants with office-ready combinations, casual ideas and clear advice on khaki, tan and beige shades.",
@@ -219,7 +219,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "collars-and-co-dress-collar-polo-review",
     title: "Collars & Co Dress Collar Polo Review: Fit & Value",
-    metaTitle: "Collars & Co Dress Collar Polo Review: Fit & Quality",
+    metaTitle: "Collars & Co Dress Collar Polo Review",
     metaDescription: "Worth considering for a structured dress collar on a lightweight stretch polo. Original fit is closer; Relaxed gives more room — compare quality and fit.",
     description: "Should you buy a Collars & Co Dress Collar Polo? Compare Original vs Relaxed fit, performance-poly fabric, care guidance and who it suits. Research-based, not a first-hand wear test.",
     excerpt: "Considering a Collars & Co Dress Collar Polo? Review its fit options, performance fabric, care instructions and whether the structured collar suits your wardrobe.",
@@ -413,7 +413,7 @@ export const POSTS: PostMeta[] = [
 {
   slug: "what-color-shirt-goes-with-black-pants",
   title: "What Color Shirt Goes with Black Pants? 7 Best Matches",
-  metaTitle: "What Color Shirt Goes with Black Pants? 7 Colors",
+  metaTitle: "What Shirt Goes with Black Pants? 7 Colors",
   metaDescription: "White, light blue, grey, cream, olive and burgundy are the best shirts for black pants. See all 7 matches, with the shoe and belt rules.",
   description: "What color shirt goes with black pants for men? Compare white, light blue, grey, cream, camel, olive and burgundy, plus shoe and outfit tips.",
   excerpt: "Discover what color shirt goes with black pants. Explore white, light blue, grey, cream, olive and burgundy combinations, plus shoes and outfit ideas for men.",
@@ -438,7 +438,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "dress-pants-with-boots",
     title: "Dress Pants with Boots for Men: Best Boots & Outfits",
-    metaTitle: "Dress Pants with Boots for Men: Best Boots & Outfits",
+    metaTitle: "Dress Pants with Boots: Best Boots for Men",
     metaDescription: "Dress pants with boots for men: see which Chelsea, lace-up and chukka boots work best, how trousers should break, and outfit ideas by color.",
     description: "A practical guide to dress pants with boots for men, covering Chelsea, lace-up and chukka styles, trouser break, color combinations and complete outfits.",
     excerpt: "Compare Chelsea, lace-up and chukka boots for dress pants, with trouser-length advice and outfit combinations for business casual and smart casual settings.",
@@ -542,7 +542,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "button-up-vs-button-down-shirt",
     title: "Button-Up vs Button-Down Shirts: What's the Difference?",
-    metaTitle: "Button-Up vs Button-Down Shirts: What's the Difference?",
+    metaTitle: "Button-Up vs Button-Down: Key Differences",
     metaDescription: "Button-up vs button-down shirts: learn how collar buttons change the shirt, which style is dressier, and when to wear each with a tie or blazer.",
     description: "Button-up vs button-down shirts: learn how collar buttons change the shirt, which style is dressier, and when to wear each with a tie or blazer.",
     excerpt: "The difference is at the collar: every button-down is a button-up, but not every button-up has collar buttons.",
@@ -560,7 +560,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "best-white-dress-shirts-for-men",
     title: "Best White Dress Shirts for Men: How to Choose the Right One",
-    metaTitle: "Best White Dress Shirts for Men: Formal Buying Guide",
+    metaTitle: "Best White Dress Shirts for Men: Buying Guide",
     metaDescription: "Compare formal white dress shirt fabrics, collars, fit, opacity and easy-care features before choosing a shirt for suits, work or formal occasions.",
     description: "A practical buying guide to white dress shirts for men, covering fabric, collar, fit, opacity and care.",
     excerpt: "Choose a white dress shirt by matching its fabric, collar and fit to your dress code and everyday needs.",
@@ -578,7 +578,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "white-button-down-shirts-for-men",
     title: "White Button-Down Shirts for Men: Oxford, Casual and Smart-Casual Guide",
-    metaTitle: "White Button-Down Shirts for Men: Oxford Casual Guide",
+    metaTitle: "White Button-Down Shirts for Men: Oxford Guide",
     metaDescription: "Choose a white Oxford button-down shirt for men: compare Oxford and casual fabrics, collar styles and fit, with chinos-and-jeans outfit ideas.",
     description: "A guide to men's white button-down shirts, including Oxford fabric, fit, styling and buying checks.",
     excerpt: "Learn how to choose and style a white button-down shirt with chinos, jeans and smart-casual outfits.",
@@ -597,7 +597,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "christmas-casual-outfits-for-men",
     title: "Christmas Casual Outfits for Men: 7 Easy House-Party Looks",
-    metaTitle: "Christmas Casual Outfits for Men: 7 House-Party Looks",
+    metaTitle: "Christmas Casual Outfits for Men: 7 Looks",
     metaDescription: "Seven easy casual Christmas outfits for men - Oxford shirts, chinos, flannel and knitwear with shoe pairings for house parties and family days. Pick a look.",
     description: "A practical guide to casual Christmas outfits for men, with shirt-led combinations, winter layers, trousers, footwear, restrained festive colors and tropical Christmas shirt styling.",
     excerpt: "Find easy casual Christmas outfits for men, from Oxford shirts and chinos to flannel, knitwear, dark denim and Christmas Hawaiian shirts.",
@@ -615,7 +615,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "christmas-dinner-outfits-for-men",
     title: "Christmas Dinner Outfits for Men: Formal Dinner Looks",
-    metaTitle: "Christmas Dinner Outfits for Men: Formal Dinner Guide",
+    metaTitle: "Christmas Dinner Outfits for Men: Formal Guide",
     metaDescription: "For Christmas dinner, match the setting: Oxford and chinos at home, a knit polo for smart casual, or a dress shirt and tailored trousers for a restaurant.",
     description: "A setting-by-setting guide to men's Christmas dinner outfits, including family meals, dinners with in-laws, upscale restaurants and evening dinners.",
     excerpt: "Choose a Christmas dinner outfit that fits the venue, from an Oxford shirt and chinos to tailored trousers and a blazer.",
@@ -651,7 +651,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "ring-around-the-collar",
     title: "How to Remove Ring Around the Collar from a Dress Shirt",
-    metaTitle: "How to Remove Ring Around the Collar from a Shirt",
+    metaTitle: "Remove Ring Around the Collar from Shirts",
     metaDescription: "Remove ring around the collar from a dress shirt with pre-treatment, gentle rubbing and a wash. Learn what causes the mark and how to stop it returning.",
     description: "A practical guide to removing ring around the collar from dress shirts, including pre-treatment, washing, and habits that help prevent the mark from returning.",
     excerpt: "Treat the collar before washing, work the treatment in gently with your fingertips, and wash as the care label directs to remove ring around the collar.",
@@ -669,7 +669,7 @@ export const POSTS: PostMeta[] = [
   {
     slug: "yellow-underarm-stains",
     title: "How to Remove Yellow Underarm Stains from White Shirts",
-    metaTitle: "How to Remove Yellow Underarm Stains from White Shirts",
+    metaTitle: "Remove Yellow Underarm Stains: White Shirts",
     metaDescription: "Remove yellow underarm stains from white shirts with soaking, oxygen-based remover or baking soda paste. Learn what causes them and how to prevent them.",
     description: "A practical guide to removing yellow underarm stains from white shirts, including soaking, pre-treatment, washing, and habits that help prevent the stains.",
     excerpt: "Soak the underarm area with an oxygen-based stain remover or a baking soda paste, then wash as the care label directs to remove yellow underarm stains.",

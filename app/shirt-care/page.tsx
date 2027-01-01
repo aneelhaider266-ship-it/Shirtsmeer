@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BreadcrumbJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Shirt Care Guides: Washing, Ironing & Stain Removal",
+  title: "Shirt Care Guides: Wash, Iron, Remove Stains",
   description:
     "Learn how to wash, iron and remove stains from dress shirts. Step-by-step care guides for collars, sweat marks, coffee, red wine and everyday washing.",
   alternates: {

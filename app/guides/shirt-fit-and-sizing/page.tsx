@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BreadcrumbJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Shirt Fit & Sizing Guides: Fit, Collars & Size Calculator",
+  title: "Shirt Fit & Sizing: Collars & Calculator",
   description:
     "Find the right dress shirt fit, collar and size. Guides to fit checks, collar types, Cuban collars, Untuckit sizing, plus a free shirt size calculator.",
   alternates: {
