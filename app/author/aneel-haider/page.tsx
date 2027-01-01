@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     absolute: "Aneel Haider, Founder & Editor of ShirtsMeer",
   },
   description:
-    "Meet Aneel Haider, founder and editor of ShirtsMeer — seven-plus years of personal experience in men's shirt styling, outfit coordination and colour combinations.",
+    "Meet Aneel Haider, founder and editor of ShirtsMeer — seven-plus years of personal experience in men's styling, outfit coordination and colour combinations.",
   alternates: {
     canonical: "https://shirtsmeer.com/author/aneel-haider",
   },

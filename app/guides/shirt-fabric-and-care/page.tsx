@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BreadcrumbJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Shirt Fabric & Care Guides: Poplin, Twill, Oxford & Washing",
+  title: "Shirt Fabric & Care Guides: Poplin & Oxford",
   description:
     "Compare shirt fabrics and learn how to care for them. Poplin vs twill vs Oxford, white dress shirts, button-down styles, plus stain and wash guides.",
   alternates: {
